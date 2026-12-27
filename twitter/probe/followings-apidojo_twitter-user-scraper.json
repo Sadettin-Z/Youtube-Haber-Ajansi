@@ -3,7 +3,7 @@
  "actor": "apidojo~twitter-user-scraper",
  "kind": "user_scraper",
  "free": true,
- "probed_at": "2026-10-12T13:40:43.143137+00:00",
+ "probed_at": "2026-12-27T09:01:50.714890+00:00",
  "input": {
   "twitterHandles": [
    "SadettinZ_"
@@ -29,7 +29,7 @@
    "description": "This is the funniest shit I have ever heard",
    "location": "",
    "followers": 11,
-   "following": 35,
+   "following": 34,
    "protected": false,
    "status": "",
    "canDm": true,
@@ -39,12 +39,12 @@
     "description": {}
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 39803,
+   "favouritesCount": 40966,
    "listedCount": 0,
    "hasCustomTimelines": false,
    "isTranslator": false,
    "mediaCount": 8,
-   "statusesCount": 301,
+   "statusesCount": 304,
    "affiliatesHighlightedLabel": {},
    "possiblySensitive": false,
    "pinnedTweetIds": [
@@ -57,48 +57,48 @@
    "inputSource": "SadettinZ_",
    "followedBy": "SadettinZ_",
    "type": "user",
-   "userName": "KantanNewsX",
-   "url": "https://x.com/KantanNewsX",
-   "twitterUrl": "https://twitter.com/KantanNewsX",
-   "id": "2022593315556986881",
-   "name": "kantan.news",
+   "userName": "erdemataytv1",
+   "url": "https://x.com/erdemataytv1",
+   "twitterUrl": "https://twitter.com/erdemataytv1",
+   "id": "2097771353176715271",
+   "name": "Erdem Atay TV",
    "isVerified": true,
    "hasNftAvatar": false,
-   "profilePicture": "https://pbs.twimg.com/profile_images/2022593769783332864/6Su5WpNJ_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/2022593315556986881/1771241370",
-   "description": "Dünya her zamankinden daha hızlı ve çok daha gürültülü. Bu karmaşa içinde haber okumayı kolaylaştırmayı amaçlıyoruz.",
-   "location": "Türkiye",
-   "followers": 1836,
-   "following": 1,
+   "profilePicture": "https://pbs.twimg.com/profile_images/2136246037366947841/5jiOM_Br_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/2097771353176715271/1798155724",
+   "description": "Erdem Atay TV resmi kanalıdır.",
+   "location": "",
+   "followers": 21612,
+   "following": 2,
    "protected": false,
    "status": "",
    "canDm": false,
    "canMediaTag": true,
-   "createdAt": "Sat Feb 14 08:46:46 +0000 2026",
+   "createdAt": "Wed Sep 09 19:37:57 +0000 2026",
    "entities": {
-    "description": {},
+    "description": [],
     "url": {
      "urls": [
       {
-       "display_url": "kantan.news",
-       "expanded_url": "https://kantan.news",
+       "display_url": "erdematay.com.tr",
+       "expanded_url": "https://www.erdematay.com.tr",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/KbR5sWUHjd"
+       "url": "https://t.co/JZ6DFq6tVs"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 30,
-   "listedCount": 12,
+   "favouritesCount": 5,
+   "listedCount": 23,
    "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 127,
-   "statusesCount": 3789,
-   "affiliatesHighlightedLabel": {},
+   "mediaCount": 376,
+   "statusesCount": 396,
+   "affiliatesHighlightedLabel": [],
    "possiblySensitive": false,
    "profileInterstitialType": "",
    "hasGraduatedAccess": true
@@ -107,52 +107,49 @@
    "inputSource": "SadettinZ_",
    "followedBy": "SadettinZ_",
    "type": "user",
-   "userName": "jeandpardaillan",
-   "url": "https://x.com/jeandpardaillan",
-   "twitterUrl": "https://twitter.com/jeandpardaillan",
-   "id": "14457172",
-   "name": "Emrah Safa Gürkan",
-   "isVerified": true,
+   "userName": "KocMezunlari",
+   "url": "https://x.com/KocMezunlari",
+   "twitterUrl": "https://twitter.com/KocMezunlari",
+   "id": "1305156530",
+   "name": "Koç Üniversitesi Mezunlar Derneği",
+   "isVerified": false,
    "hasNftAvatar": false,
-   "profilePicture": "https://pbs.twimg.com/profile_images/1481706621424345093/69ECdQA5_normal.jpg",
-   "coverPicture": "https://pbs.twimg.com/profile_banners/14457172/1715599772",
-   "description": "Prof.Dr./Georgetown'12-Bilkent'03&06 TUBA Young Scientist Award/14th Kadir Has Promising Scientist Aw./TUBA Monograph Aw. - İletişim:content@omnibuslive.com",
-   "location": "İstanbul",
-   "followers": 491714,
-   "following": 1795,
+   "profilePicture": "https://pbs.twimg.com/profile_images/704248998211788801/lEOMr9t5_normal.jpg",
+   "coverPicture": "https://pbs.twimg.com/profile_banners/1305156530/1520250291",
+   "description": "Koç Üniversitesi Mezunlar Derneği Twitter hesabıdır.",
+   "location": "",
+   "followers": 1100,
+   "following": 172,
    "protected": false,
    "status": "",
-   "canDm": false,
-   "canMediaTag": true,
-   "createdAt": "Mon Apr 21 01:51:54 +0000 2008",
+   "canDm": true,
+   "canMediaTag": false,
+   "createdAt": "Tue Mar 26 18:12:40 +0000 2013",
    "entities": {
-    "description": {},
+    "description": [],
     "url": {
      "urls": [
       {
-       "display_url": "youtube.com/channel/UCmZUV…",
-       "expanded_url": "https://www.youtube.com/channel/UCmZUVTP8dtWqmsVhqt7tPEQ",
+       "display_url": "kume.ku.edu.tr",
+       "expanded_url": "http://kume.ku.edu.tr",
        "indices": [
         0,
         23
        ],
-       "url": "https://t.co/dAjRQeyvIs"
+       "url": "https://t.co/WrXDdQir2s"
       }
      ]
     }
    },
    "fastFollowersCount": 0,
-   "favouritesCount": 32698,
-   "listedCount": 727,
-   "hasCustomTimelines": true,
+   "favouritesCount": 63,
+   "listedCount": 3,
+   "hasCustomTimelines": false,
    "isTranslator": false,
-   "mediaCount": 5235,
-   "statusesCount": 54968,
-   "affiliatesHighlightedLabel": {},
+   "mediaCount": 486,
+   "statusesCount": 599,
+   "affiliatesHighlightedLabel": [],
    "possiblySensitive": false,
-   "pinnedTweetIds": [
-    "1975572500525224034"
-   ],
    "profileInterstitialType": "",
    "hasGraduatedAccess": true
   }
@@ -160,13 +157,13 @@
  "handles_seen": [
   "GazeteOksijen",
   "KantanNewsX",
+  "KocMezunlari",
   "OguzhanUgur",
   "SadettinZ_",
-  "andmcetin",
+  "erdemataytv1",
   "jeandpardaillan",
   "mesutcevik",
-  "nihadagenc",
-  "timursoykan",
+  "timursoykan111",
   "yunuspaksoy"
  ]
 }

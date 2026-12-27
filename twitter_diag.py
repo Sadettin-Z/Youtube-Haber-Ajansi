@@ -37,11 +37,19 @@ def store(q):
     for x in get("store", search=q, limit=30, sortBy="popularity")["items"]:
         o.append(f"{x['username']}~{x['name']} | users30={x['stats'].get('totalUsers30Days')} runs30={json.dumps((x['stats'].get('publicActorRunStats30Days')))} | rate={x.get('actorReviewRating')} | {json.dumps(x.get('currentPricingInfo'))[:420]}")
     return "\n".join(o)
-X = "xquik~x-tweet-scraper"; KA = "kaitoeasyapi~twitter-x-data-tweet-scraper-pay-per-result-cheapest"; AD = "apidojo~tweet-scraper"
-u = get("users/me") or {}; print("PLAN", (u.get("plan") or {}).get("id"), (u.get("plan") or {}).get("monthlyUsageCreditsUsd"), "paying", u.get("isPaying"))
-jobs = [lambda a=a: meta(a) for a in (X, KA, AD, "data-slayer~twitter-followings")] + [lambda a=a: lastlog(a) for a in (X, KA)] + [
-    lambda: run(X, {"searchTerms": ["from:erdemataytv1"], "maxItems": 3, "sort": "Latest"}),
-    lambda: run(X, {"twitterHandles": ["erdemataytv1"], "maxItems": 3, "sort": "Latest"}),
-    lambda: store("twitter tweet scraper"), lambda: store("x twitter user timeline tweets")]
+X = "xquik~x-tweet-scraper"
+def xq(inp):
+    d = requests.post(f"{B}/acts/{X}/runs", params={"timeout": 120}, headers=K, json=inp, timeout=60).json()["data"]
+    while d["status"] not in ("SUCCEEDED", "FAILED", "ABORTED", "TIMED-OUT"):
+        time.sleep(3); d = get(f"actor-runs/{d['id']}")
+    ks = get(f"key-value-stores/{d['defaultKeyValueStoreId']}/keys")["items"]
+    o = f"### XQ {json.dumps(inp)} {d['status']} msg={d.get('statusMessage')} opts={d.get('options')} keys={[k['key'] for k in ks]}"
+    for k in ks:
+        if k["key"] != "INPUT": o += f"\nKV {k['key']} " + requests.get(f"{B}/key-value-stores/{d['defaultKeyValueStoreId']}/records/{k['key']}", headers=K, timeout=60).text[:1500]
+    raw = requests.get(f"{B}/datasets/{d['defaultDatasetId']}/items", headers=K, timeout=60).json()
+    return o + f"\nRAWITEMS {len(raw)} {json.dumps(raw[:1], ensure_ascii=False)[:700]}"
+lim = get("users/me/limits") or {}; print("USED", (lim.get("current") or {}).get("monthlyUsageUsd"), "OF", (lim.get("limits") or {}).get("maxMonthlyUsageUsd"))
+C = ["scrape.badger~twitter-tweets-scraper", "feedminer~x-tweet-scraper", "altimis~scweet", "clearcaption~x-tweet-scraper-complete", "apisamurai~x-twitter-scraper", "lance_api~x-tweet-scraper-api", "theagents~twitter-scraper", "winterlock~x-tweet-scraper", "apitai~x-tweets-scraper", "gentle_cloud~twitter-tweets-scraper"]
+jobs = [lambda a=a: meta(a) for a in C] + [lambda: xq({"twitterHandles": ["erdemataytv1", "haskologlu"], "maxItems": 5}), lambda: xq({"searchTerms": ["from:haskologlu"], "maxItems": 5, "mode": "search"})]
 with ThreadPoolExecutor(8) as ex:
     for r in ex.map(lambda f: f(), jobs): print(r, flush=True)

@@ -21,10 +21,6 @@ def meta(a):
 def out(jobs, n=4):
     with ThreadPoolExecutor(n) as ex: res = list(ex.map(lambda f: f(), jobs))
     print("### B64 " + base64.b64encode(gzip.compress(json.dumps(res, ensure_ascii=False).encode())).decode())
-a = now - timedelta(hours=120); day = f"{a:%Y-%m-%d}"; f = lambda d: f"{d:%Y-%m-%d_%H:%M:%S}_UTC"; S = "simoit~x-twitter-search-tweets-scrapper"
-b = {"inputTargetType": "search", "sort": "latest", "includeReplies": True, "includeRetweets": True, "maxItems": 300}
-out([
- lambda: go(S, {**b, "rawQuery": f"(from:AdaletBakanim OR from:cucesiqen OR from:sjw_erlik) since:{day}"}),
- lambda: go(S, {**b, "rawQuery": f"(from:AdaletBakanim OR from:cucesiqen OR from:sjw_erlik) since:{f(a)} until:{f(now)}"}),
- lambda: go(S, {**b, "rawQuery": f"from:sjw_erlik since:{day}"}),
-], n=3)
+a = now - timedelta(hours=120); f = lambda d: f"{d:%Y-%m-%d_%H:%M:%S}_UTC"; S = "simoit~x-twitter-search-tweets-scrapper"
+b = {"inputTargetType": "search", "sort": "latest", "includeReplies": True, "includeRetweets": True, "maxItems": 1000}
+out([lambda: go(S, {**b, "rawQuery": f"(from:sjw_erlik OR from:AdaletBakanim OR from:cucesiqen) include:nativeretweets since:{f(a)} until:{f(now)}"})])

@@ -21,12 +21,18 @@ def meta(a):
 def out(jobs, n=4):
     with ThreadPoolExecutor(n) as ex: res = list(ex.map(lambda f: f(), jobs))
     print("### B64 " + base64.b64encode(gzip.compress(json.dumps(res, ensure_ascii=False).encode())).decode())
-q = [f"from:{h} since:{(now - timedelta(hours=48)):%Y-%m-%d_%H:%M:%S}_UTC" for h in H]
+T, U = "scrape.badger~twitter-tweets-scraper", "scrape.badger~twitter-user-scraper"
+def modes(a):
+    d = get(f"acts/{a}"); bd = get("actor-builds/" + d["taggedBuilds"]["latest"]["buildId"]); s = bd.get("inputSchema"); s = json.loads(s) if isinstance(s, str) else s
+    return {"modes": a, "enum": s["properties"]["mode"].get("enum"), "readme": (bd.get("readme") or "")[:7000]}
+ids = "2137120450647916921,2136855648168001542,2136751533618237801,2136851955251109955,2136485554157965637,2136819468923752588,2136801238268235903,1111111111111111111"
 out([
- lambda: go("altimis~scweet", {"scrape": "tweets", "search_terms": q, "max_items": 300, "search_sort": "Latest"}),
- lambda: go("winterlock~x-tweet-scraper", {"searchTerms": q, "maxItems": 300, "sort": "Latest"}),
- lambda: go("apitai~x-tweets-scraper", {"searchTerms": q, "maxTweetsPerInput": 100, "searchType": "Latest"}),
- lambda: go("scrape.badger~twitter-tweets-scraper", {"mode": "Advanced Search", "query": q[1], "query_type": "Latest", "max_results": 100}),
- lambda: go("gentle_cloud~twitter-tweets-scraper", {"start_urls": [{"url": f"https://x.com/{h}/with_replies"} for h in H], "since_date": f"{now - timedelta(hours=48):%Y-%m-%d}", "result_count": "300"}),
- *[lambda a=a: meta(a) for a in ("hyperbach~x-tweet-scraper", "simoit~x-twitter-search-tweets-scrapper", "xtdata~twitter-x-scraper", "igolaizola~x-twitter-scraper-ppe", "scrape.badger~twitter-user-scraper", "panix~x-tweets-scraper", "rowfinch~x-tweet-scraper")],
+ lambda: modes(U),
+ lambda: go(U, {"mode": "Get User by Username", "username": "sjw_erlik", "max_results": 1}),
+ lambda: go(U, {"mode": "Get User by Username", "username": "cucesiqen", "max_results": 1}),
+ lambda: go(T, {"mode": "Get a Few Tweets", "tweets": ids}),
+ lambda: go(T, {"mode": "Advanced Search", "query": f"(from:sjw_erlik OR from:cucesiqen) since:{now - timedelta(days=60):%Y-%m-%d}", "query_type": "Latest", "max_results": 40}),
+ lambda: go("gentle_cloud~twitter-tweets-scraper", {"start_urls": [{"url": "https://x.com/sjw_erlik"}], "since_date": f"{now - timedelta(days=60):%Y-%m-%d}", "result_count": "15"}),
+ lambda: go("gentle_cloud~twitter-tweets-scraper", {"start_urls": [{"url": "https://x.com/cucesiqen"}], "since_date": f"{now - timedelta(days=60):%Y-%m-%d}", "result_count": "15"}),
+ lambda: go(T, {"mode": "Advanced Search", "query": f"from:GazeteOksijen since:{now - timedelta(hours=24):%Y-%m-%d_%H:%M:%S}_UTC", "query_type": "Latest", "max_results": 100}),
 ])

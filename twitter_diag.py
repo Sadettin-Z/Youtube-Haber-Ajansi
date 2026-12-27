@@ -37,19 +37,38 @@ def store(q):
     for x in get("store", search=q, limit=30, sortBy="popularity")["items"]:
         o.append(f"{x['username']}~{x['name']} | users30={x['stats'].get('totalUsers30Days')} runs30={json.dumps((x['stats'].get('publicActorRunStats30Days')))} | rate={x.get('actorReviewRating')} | {json.dumps(x.get('currentPricingInfo'))[:420]}")
     return "\n".join(o)
-X = "xquik~x-tweet-scraper"
-def xq(inp):
-    d = requests.post(f"{B}/acts/{X}/runs", params={"timeout": 120}, headers=K, json=inp, timeout=60).json()["data"]
-    while d["status"] not in ("SUCCEEDED", "FAILED", "ABORTED", "TIMED-OUT"):
+from datetime import datetime, timedelta, timezone
+H = ["GazeteOksijen", "haskologlu", "yunuspaksoy", "erdemataytv1"]; now = datetime.now(timezone.utc); since = now - timedelta(hours=24)
+f = lambda d: d.strftime("%Y-%m-%d_%H:%M:%S_UTC")
+q = [f"from:{h} since:{f(since)} until:{f(now)}" for h in H]
+def h_of(t):
+    u = t.get("author") or t.get("user") or {}
+    u = u if isinstance(u, dict) else {}
+    return u.get("userName") or u.get("username") or u.get("screen_name") or u.get("handle") or t.get("username") or t.get("handle") or t.get("screen_name") or t.get("author_username") or "?"
+def test(a, inp):
+    r = requests.post(f"{B}/acts/{a}/runs", params={"timeout": 150, "maxTotalChargeUsd": 0.12}, headers=K, json=inp, timeout=60).json()
+    if "data" not in r: return f"### T {a} START-ERR {json.dumps(r)[:500]}"
+    d = r["data"]; t = time.time()
+    while d["status"] not in ("SUCCEEDED", "FAILED", "ABORTED", "TIMED-OUT") and time.time() - t < 170:
         time.sleep(3); d = get(f"actor-runs/{d['id']}")
-    ks = get(f"key-value-stores/{d['defaultKeyValueStoreId']}/keys")["items"]
-    o = f"### XQ {json.dumps(inp)} {d['status']} msg={d.get('statusMessage')} opts={d.get('options')} keys={[k['key'] for k in ks]}"
-    for k in ks:
-        if k["key"] != "INPUT": o += f"\nKV {k['key']} " + requests.get(f"{B}/key-value-stores/{d['defaultKeyValueStoreId']}/records/{k['key']}", headers=K, timeout=60).text[:1500]
-    raw = requests.get(f"{B}/datasets/{d['defaultDatasetId']}/items", headers=K, timeout=60).json()
-    return o + f"\nRAWITEMS {len(raw)} {json.dumps(raw[:1], ensure_ascii=False)[:700]}"
-lim = get("users/me/limits") or {}; print("USED", (lim.get("current") or {}).get("monthlyUsageUsd"), "OF", (lim.get("limits") or {}).get("maxMonthlyUsageUsd"))
-C = ["scrape.badger~twitter-tweets-scraper", "feedminer~x-tweet-scraper", "altimis~scweet", "clearcaption~x-tweet-scraper-complete", "apisamurai~x-twitter-scraper", "lance_api~x-tweet-scraper-api", "theagents~twitter-scraper", "winterlock~x-tweet-scraper", "apitai~x-tweets-scraper", "gentle_cloud~twitter-tweets-scraper"]
-jobs = [lambda a=a: meta(a) for a in C] + [lambda: xq({"twitterHandles": ["erdemataytv1", "haskologlu"], "maxItems": 5}), lambda: xq({"searchTerms": ["from:haskologlu"], "maxItems": 5, "mode": "search"})]
-with ThreadPoolExecutor(8) as ex:
-    for r in ex.map(lambda f: f(), jobs): print(r, flush=True)
+    it = requests.get(f"{B}/datasets/{d['defaultDatasetId']}/items", params={"limit": 1000}, headers=K, timeout=60).json()
+    c = {}
+    for x in it: c[h_of(x)] = c.get(h_of(x), 0) + 1
+    ids = sorted({str(x.get("id") or x.get("tweet_id") or x.get("id_str") or x.get("tweetId") or x.get("rest_id")) for x in it})
+    lg = str(get(f"actor-runs/{d['id']}/log"))
+    out = [f"### T {a} {d['status']} {time.time()-t:.0f}s usd={d.get('usageTotalUsd')} charged={d.get('chargedEventCounts')} n={len(it)} uniq={len(ids)} by={c} msg={d.get('statusMessage')}", "IDS " + " ".join(ids)]
+    out.append("KEYS " + json.dumps({k: str(v)[:70] for k, v in (it[0] if it else {}).items()}, ensure_ascii=False)[:3000])
+    for x in it:
+        if any(k for k in x if "quot" in k.lower() and isinstance(x[k], (dict,)) and x[k]): out.append("QUOTE " + json.dumps(x, ensure_ascii=False)[:3500]); break
+    if not it: out.append("LOG " + lg[-1500:])
+    return "\n".join(out)
+jobs = [
+ ("altimis~scweet", {"scrape": "tweets", "search_terms": q, "max_items": 200, "search_sort": "Latest"}),
+ ("feedminer~x-tweet-scraper", {"searchTerms": q, "maxItems": 200, "sort": "Latest"}),
+ ("theagents~twitter-scraper", {"searchTerms": q, "maxItems": 200, "queryType": "Latest"}),
+ ("scrape.badger~twitter-tweets-scraper", {"mode": "Advanced Search", "query": "(" + " OR ".join("from:" + h for h in H) + f") since:{f(since)} until:{f(now)}", "query_type": "Latest", "max_results": 200}),
+ ("lance_api~x-tweet-scraper-api", {"searchQueries": q, "sort": "latest", "maxResults": 19}),
+ ("gentle_cloud~twitter-tweets-scraper", {"start_urls": [{"url": "https://x.com/" + h} for h in H], "since_date": since.strftime("%Y-%m-%d"), "result_count": "100"}),
+]
+with ThreadPoolExecutor(6) as ex:
+    for r in ex.map(lambda j: test(*j), jobs): print(r, flush=True)

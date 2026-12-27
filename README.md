@@ -3,7 +3,7 @@
 YouTube news channels (and one column) are fetched daily and turned into a topic-by-topic Turkish news report, delivered to Discord and saved under `manual/`.
 
 ## What it does
-- Lists each channel's videos of the last 24 hours (YouTube Data API), skips Shorts, fetches the transcript via Apify.
+- Lists each channel's videos of the last 24 hours (YouTube Data API), skips Shorts, fetches the transcript via Apify. For the channels in `LIVE_ONLY_CHANNELS` (49W) only finished live streams are taken, counted by the time the stream ended.
 - Sends the **raw** transcript to Gemini in one call per content (`REPORT_PROMPT` in `main.py`). There is no cleaning, summarising or consolidation step: the model splits the content into topics, keeps only the topics that pass the relevance test (Türkiye, wars, big powers, world-scale economy and technology; chat, promotions, sport, lifestyle, history lectures, profiles and single incidents abroad are dropped) and writes one headline and one 2–6 sentence paragraph per topic, core first, with numbers, names and quotes verbatim and nothing added.
 - Assembles the report: date, list of contents, then one section per content (channel, title, link, its topics).
 - Sends it to Discord (text + PDF) and writes `manual/Youtube Gündem Raporu YYYY-MM-DD.md` and `manual/icerikler.json` (the transcripts), which the workflow commits.

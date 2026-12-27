@@ -60,7 +60,11 @@ CHANNELS = {
     "Murat Yetkin": "@muratyetkinreport",
     "Atilla Yeşilada": "@atillayesilada",
     "Mesele Ekonomi": "@MeseleEkonomi",
+    "49W": "@49W",
 }
+
+# Yalnızca canlı yayınları alınan kanallar (CHANNELS'taki adlar); diğer videoları atlanır.
+LIVE_ONLY_CHANNELS = {"49W"}
 
 # ============================================================================
 # KÖŞE YAZISI KAYNAĞI
@@ -349,6 +353,34 @@ LOOKBACK_HOURS = float(os.getenv("LOOKBACK_HOURS") or 24)
 LATEST_ONLY = (os.getenv("LATEST_ONLY") or "").strip().lower() in ("1", "true", "yes")
 
 
+def _youtube_api(resource, **params):
+    res = requests.get(f"https://www.googleapis.com/youtube/v3/{resource}",
+                       params={**params, "key": YOUTUBE_API_KEY}, timeout=30).json()
+    if "error" in res:
+        raise RuntimeError(f"YouTube API {resource}: {res['error'].get('message', res['error'])}")
+    return res
+
+
+def _finished_streams(uploads_id):
+    """Kanalın biten canlı yayınları, en yeni önce: [(bitiş zamanı, video_id, başlık)].
+
+    "UU..." yüklemeler listesinin "UULV..." karşılığı kanalın Canlı sekmesidir (prömiyerler
+    girmez). Zaman olarak yayının bitişi alınır: transkript ancak o zaman oluşur ve önceden
+    planlanan yayının publishedAt'i günler öncesini gösterebilir. Süren ve planlanan
+    yayınların bitişi yoktur, atlanır; bitince sonraki çalıştırmada alınırlar."""
+    playlist = _youtube_api("playlistItems", part="contentDetails", maxResults=50,
+                            playlistId="UULV" + uploads_id[2:])
+    ids = [i["contentDetails"]["videoId"] for i in playlist["items"]]
+    if not ids:
+        return []
+    streams = []
+    for v in _youtube_api("videos", part="snippet,liveStreamingDetails", id=",".join(ids))["items"]:
+        end = v.get("liveStreamingDetails", {}).get("actualEndTime")
+        if end:
+            streams.append((isodate.parse_datetime(end), v["id"], v["snippet"]["title"]))
+    return sorted(streams, reverse=True)
+
+
 def get_latest_video_list():
     log("📡 YouTube'dan son videolar çekiliyor...")
     found_videos = []
@@ -366,20 +398,26 @@ def get_latest_video_list():
                 timeout=30
             ).json()
             uploads_id = c_res["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
-            res = requests.get(
-                f"https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId={uploads_id}&maxResults=5&key={YOUTUBE_API_KEY}",
-                timeout=30
-            ).json()
-            for item in res.get("items", []):
-                pub_date = datetime.strptime(item["snippet"]["publishedAt"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+            if name in LIVE_ONLY_CHANNELS:
+                candidates = _finished_streams(uploads_id)
+            else:
+                res = requests.get(
+                    f"https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId={uploads_id}&maxResults=5&key={YOUTUBE_API_KEY}",
+                    timeout=30
+                ).json()
+                candidates = [(
+                    datetime.strptime(item["snippet"]["publishedAt"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc),
+                    item["snippet"]["resourceId"]["videoId"],
+                    item["snippet"]["title"],
+                ) for item in res.get("items", [])]
+            for pub_date, video_id, title in candidates:
                 if pub_date > yesterday_dt and not (LATEST_ONLY and taken):
-                    video_id = item["snippet"]["resourceId"]["videoId"]
                     short, duration = is_short(video_id)
                     if not short:
                         taken += 1
                         found_videos.append({
                             "name": name,
-                            "title": item["snippet"]["title"],
+                            "title": title,
                             "video_id": video_id,
                             "duration": duration,
                             "url": f"https://www.youtube.com/watch?v={video_id}",
@@ -558,7 +596,7 @@ def call_gemini(prompt, label="Gemini", response_schema=None, rounds=3):
     return None
 
 
-_NON_PERSON_CHANNEL = re.compile(r"\b(tv|report|haber|ajans|kanal|ekonomi)\b", re.IGNORECASE)
+_NON_PERSON_CHANNEL = re.compile(r"\b(tv|report|haber|ajans|kanal|ekonomi|49w)\b", re.IGNORECASE)
 
 
 def _commentator_line(video):

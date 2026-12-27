@@ -21,4 +21,6 @@ def meta(a):
 def out(jobs, n=4):
     with ThreadPoolExecutor(n) as ex: res = list(ex.map(lambda f: f(), jobs))
     print("### B64 " + base64.b64encode(gzip.compress(json.dumps(res, ensure_ascii=False).encode())).decode())
-out([lambda: go("panix~x-tweets-scraper", {"usernames": ["AdaletBakanim", "cucesiqen"], "maxTweetsPerAccount": 150, "includeRetweets": True, "since": "2026-12-22"}, 0.15)], 1)
+s, u = "since:2026-12-21_19:00:00_UTC", "until:2026-12-27_19:00:00_UTC"
+def a(q): return lambda: go("altimis~scweet", {"scrape": "tweets", "search_sort": "Latest", "max_items": 100, "search_terms": [q]})
+out([a(f"from:cucesiqen {s}"), a(f"from:cucesiqen {s} {u}"), a(f"(from:cucesiqen) {s} {u}"), a(f"from:cucesiqen include:nativeretweets {s} {u}")], 4)

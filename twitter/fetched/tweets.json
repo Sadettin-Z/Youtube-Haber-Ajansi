@@ -1,7 +1,7 @@
 {
  "date": "27.12.2026",
- "since": "2026-12-26T22:28:30+03:00",
- "until": "2026-12-27T22:28:30+03:00",
+ "since": "2026-12-26T22:34:22+03:00",
+ "until": "2026-12-27T22:34:22+03:00",
  "problems": [
   "The priority account TaKendisiyimBen could not be read: it is private, only followers it has approved can see its posts."
  ],
@@ -14,33 +14,12 @@
   },
   {
    "handle": "cucesiqen",
-   "since": "2026-12-26T22:28:30+03:00",
+   "since": "2026-12-26T22:34:22+03:00",
    "complete": true,
    "posts": []
   }
  ],
- "accounts": 1,
+ "accounts": 0,
  "accounts_without_posts": [],
- "tweets": [
-  {
-   "id": "2137147804091080785",
-   "handle": "timursoykan111",
-   "name": "Timur Soykan",
-   "text": "BirGün TV’de yayında. Prof. Yankı Yazgan anlattı: Erdoğan’a bağlılığın psikolojisi… I Timur So... https://youtu.be/exb4IxeINbU?is=8cpdL9y4ffRPy6t9 @YouTube aracılığıyla",
-   "url": "https://x.com/timursoykan111/status/2137147804091080785",
-   "created_at": "2026-12-27T14:25:17+03:00",
-   "likes": 238,
-   "retweets": 26,
-   "replies": 7,
-   "views": 19914,
-   "is_quote": false,
-   "is_retweet": false,
-   "links": [
-    "https://youtu.be/exb4IxeINbU?is=8cpdL9y4ffRPy6t9"
-   ],
-   "media": [],
-   "thread_parts": 1,
-   "continues": null
-  }
- ]
+ "tweets": []
 }

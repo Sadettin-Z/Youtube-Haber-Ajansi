@@ -62,13 +62,38 @@ def test(a, inp):
         if any(k for k in x if "quot" in k.lower() and isinstance(x[k], (dict,)) and x[k]): out.append("QUOTE " + json.dumps(x, ensure_ascii=False)[:3500]); break
     if not it: out.append("LOG " + lg[-1500:])
     return "\n".join(out)
+
+G = "gentle_cloud~twitter-tweets-scraper"; AL = "altimis~scweet"; S24 = since.strftime("%Y-%m-%d")
+def go(a, inp):
+    d = requests.post(f"{B}/acts/{a}/runs", params={"timeout": 200, "maxTotalChargeUsd": 0.15}, headers=K, json=inp, timeout=60).json()
+    if "data" not in d: return None, str(d)[:300], []
+    d = d["data"]; t = time.time()
+    while d["status"] not in ("SUCCEEDED", "FAILED", "ABORTED", "TIMED-OUT") and time.time() - t < 210:
+        time.sleep(3); d = get(f"actor-runs/{d['id']}")
+    it = requests.get(f"{B}/datasets/{d['defaultDatasetId']}/items", params={"limit": 2000}, headers=K, timeout=60).json()
+    return d, f"{d['status']} {time.time()-t:.0f}s usd={d.get('usageTotalUsd')} ch={d.get('chargedEventCounts')} n={len(it)} msg={d.get('statusMessage')}", it
+def who(x):
+    m = __import__("re").search(r'"(?:screen_name|userName|username|handle)": "([^"]+)"', json.dumps(x.get("user") or x.get("author") or x)); return m.group(1) if m else "?"
+def show(tag, a, inp):
+    d, st, it = go(a, inp); c = {}
+    for x in it: c[who(x)] = c.get(who(x), 0) + 1
+    ds = sorted(__import__("email.utils").utils.parsedate_to_datetime(x["created_at"]) for x in it if isinstance(x.get("created_at"), str) and "+0000" in x["created_at"])
+    out = [f"### S {tag} {st} by={c} first={ds[0] if ds else None} last={ds[-1] if ds else None}"]
+    out.append("IDS " + " ".join(sorted({str(x.get("id_str") or x.get("id") or x.get("tweet_id") or x.get("tweetId")) for x in it})))
+    seen = set()
+    for x in it:
+        ks = [k for k, v in x.items() if v not in (None, "", [], {}, False) and any(w in k.lower() for w in ("quot", "retweeted_", "retweet", "reply", "note"))]
+        key = tuple(sorted(k for k in ks if "count" not in k))
+        if key not in seen and len(seen) < 6:
+            seen.add(key); out.append(f"SAMPLE {key} " + json.dumps(x, ensure_ascii=False)[:4200])
+    if not it and d: out.append("LOG " + str(get(f"actor-runs/{d['id']}/log"))[-1200:])
+    return "\n".join(out)
 jobs = [
- ("altimis~scweet", {"scrape": "tweets", "search_terms": q, "max_items": 200, "search_sort": "Latest"}),
- ("feedminer~x-tweet-scraper", {"searchTerms": q, "maxItems": 200, "sort": "Latest"}),
- ("theagents~twitter-scraper", {"searchTerms": q, "maxItems": 200, "queryType": "Latest"}),
- ("scrape.badger~twitter-tweets-scraper", {"mode": "Advanced Search", "query": "(" + " OR ".join("from:" + h for h in H) + f") since:{f(since)} until:{f(now)}", "query_type": "Latest", "max_results": 200}),
- ("lance_api~x-tweet-scraper-api", {"searchQueries": q, "sort": "latest", "maxResults": 19}),
- ("gentle_cloud~twitter-tweets-scraper", {"start_urls": [{"url": "https://x.com/" + h} for h in H], "since_date": since.strftime("%Y-%m-%d"), "result_count": "100"}),
+ ("gc-count5", G, {"start_urls": [{"url": "https://x.com/" + h} for h in H[:2]], "since_date": S24, "result_count": "5"}),
+ ("gc-one-prolific", G, {"start_urls": [{"url": "https://x.com/GazeteOksijen"}], "since_date": S24, "result_count": "300"}),
+ ("gc-3-others", G, {"start_urls": [{"url": "https://x.com/" + h} for h in H[1:]], "since_date": S24, "result_count": "100"}),
+ ("altimis", AL, {"scrape": "tweets", "search_terms": q, "max_items": 200, "search_sort": "Latest"}),
 ]
-with ThreadPoolExecutor(6) as ex:
-    for r in ex.map(lambda j: test(*j), jobs): print(r, flush=True)
+print("README4", "\n".join((requests.get(f"{B}/actor-builds/" + get(f"acts/{G}")["taggedBuilds"]["latest"]["buildId"], headers=K, timeout=60).json()["data"].get("readme") or "").splitlines())[:3000])
+with ThreadPoolExecutor(4) as ex:
+    for r in ex.map(lambda j: show(*j), jobs): print(r, flush=True)

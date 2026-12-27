@@ -22,11 +22,5 @@ def out(jobs, n=4):
     with ThreadPoolExecutor(n) as ex: res = list(ex.map(lambda f: f(), jobs))
     print("### B64 " + base64.b64encode(gzip.compress(json.dumps(res, ensure_ascii=False).encode())).decode())
 h = "TaKendisiyimBen"
-def pub():
-    r = requests.get(f"https://syndication.twitter.com/srv/timeline-profile/screen-name/{h}", headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
-    return {"actor": "syndication", "status": r.status_code, "text": r.text[:200000]}
-out([lambda: go("gentle_cloud~twitter-tweets-scraper", {"start_urls": [{"url": f"https://x.com/{h}"}], "since_date": "2026-01-01", "result_count": "20"}),
-     lambda: go("altimis~scweet", {"scrape": "tweets", "search_sort": "Latest", "max_items": 20, "search_terms": [f"from:{h}"]}),
-     lambda: go("altimis~scweet", {"scrape": "tweets", "search_sort": "Latest", "max_items": 10, "search_terms": [f"@{h}"]}),
-     lambda: go("panix~x-tweets-scraper", {"tweetUrls": [f"https://x.com/{h}"]}),
-     pub], 5)
+out([lambda: go("panix~x-tweets-scraper", {"usernames": [h], "maxTweetsPerAccount": 20, "includeRetweets": True, "includeProfile": True}),
+     lambda: go("altimis~scweet", {"scrape": "tweets", "search_sort": "Latest", "max_items": 100, "search_terms": [f"from:{h}"]})], 2)

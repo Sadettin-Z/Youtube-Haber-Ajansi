@@ -1,10 +1,10 @@
 {
- "month": "2026-10",
+ "month": "2026-12",
  "free_runs": {
-  "apidojo~twitter-user-scraper": 2,
-  "apidojo~tweet-scraper": 3
+  "apidojo~twitter-user-scraper": 1,
+  "apidojo~tweet-scraper": 2
  },
- "paid_items": 272,
- "paid_runs": 7,
+ "paid_items": 35,
+ "paid_runs": 3,
  "notes": []
 }

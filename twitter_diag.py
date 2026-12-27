@@ -312,7 +312,9 @@ lists = {}
 def one(j):
     for n in (1, 2):
         rows = run_actor(j[0], j[1](X_HANDLE)); hs = [r.get("screen_name") or r.get("userName") or r.get("username") for r in rows]
-        lists[(j[0], n)] = hs
+        bad = [{k: v for k, v in r.items() if k != "description"} for r, h in zip(rows, hs) if not h]
+        print("### BAD", j[0], n, len(bad), json.dumps(bad, ensure_ascii=False)[:1800])
+        lists[(j[0], n)] = [h for h in hs if h]
 with ThreadPoolExecutor(2) as ex: list(ex.map(one, FOLLOWING_SOURCES))
 u = {h.lower() for v in lists.values() for h in v}
 for k, v in lists.items(): print("### LIST", k, len(v), "unique", len(set(v)), "missing vs union", sorted(u - {h.lower() for h in v}))

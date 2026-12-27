@@ -21,6 +21,14 @@ def meta(a):
 def out(jobs, n=4):
     with ThreadPoolExecutor(n) as ex: res = list(ex.map(lambda f: f(), jobs))
     print("### B64 " + base64.b64encode(gzip.compress(json.dumps(res, ensure_ascii=False).encode())).decode())
-T = "scrape.badger~twitter-tweets-scraper"; f = lambda d: f"{d:%Y-%m-%d_%H:%M:%S}_UTC"; D = lambda n: now - timedelta(days=n)
-def s(h, a, b): return go(T, {"mode": "Advanced Search", "query": f"from:{h} since:{f(a)} until:{f(b)}", "query_type": "Latest", "max_results": 1000})
-out([lambda: s("sjw_erlik", D(7), now), lambda: s("cucesiqen", D(7), now), lambda: s("AdaletBakanim", D(7), now)] + [lambda n=n: s("AdaletBakanim", D(n + 1), D(n)) for n in range(7)] + [lambda: go("altimis~scweet", {"scrape": "tweets", "search_terms": [f"from:sjw_erlik since:{f(D(7))}"], "max_items": 100, "search_sort": "Latest"})], n=3)
+a = now - timedelta(hours=120); f = f"{a:%Y-%m-%d_%H:%M:%S}_UTC"; H2 = ["AdaletBakanim", "cucesiqen"]; day = f"{a:%Y-%m-%d}"
+ids = ["2137120450647916921", "2136855648168001542", "2136751533618237801", "2136851955251109955", "2136485554157965637", "2136819468923752588", "2136801238268235903"]
+out([
+ lambda: go("altimis~scweet", {"scrape": "tweets", "search_terms": [f"from:{h} since:{f}" for h in H2], "max_items": 300, "search_sort": "Latest"}),
+ lambda: go("simoit~x-twitter-search-tweets-scrapper", {"inputTargetType": "search", "rawQuery": f"(from:AdaletBakanim OR from:cucesiqen OR from:sjw_erlik) since:{day}", "sort": "Latest", "includeReplies": True, "includeRetweets": True, "maxItems": 300}),
+ lambda: go("hyperbach~x-tweet-scraper", {"twitterHandles": H, "start": day, "includeReplies": True, "includeRetweets": True, "maxItems": 300}),
+ lambda: go("rowfinch~x-tweet-scraper", {"searchTerms": [f"from:{h} since:{day}" for h in H2], "maxItems": 300, "sort": "Latest"}),
+ lambda: go("hyperbach~x-tweet-scraper", {"startUrls": ids, "maxItems": 20}),
+ lambda: go("panix~x-tweets-scraper", {"tweetUrls": ids}),
+ lambda: meta("simoit~x-twitter-search-tweets-scrapper"),
+], n=4)

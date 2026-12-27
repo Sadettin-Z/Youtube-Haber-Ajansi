@@ -1,0 +1,56 @@
+# Runs the code of the Twitter-Haber-Ajansi repo with the Apify key stored in this repo.
+# The result is saved here in twitter/fetched/ and copied to that repo's data/ when a report is made.
+name: Twitter Fetch
+on:
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: 'How many hours to look back (24 = daily, 168 = weekly)'
+        type: string
+        default: '24'
+      accounts:
+        description: 'Only these accounts, comma separated; empty = everyone followed'
+        type: string
+        default: ''
+      refresh_accounts:
+        description: 'Fetch the following list again now (it is refreshed every 30 days anyway; about $0.19)'
+        type: boolean
+        default: false
+concurrency:
+  group: twitter-fetch
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Sadettin-Z/Twitter-Haber-Ajansi
+          ref: main
+          path: .twitter-repo
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - run: pip install requests
+      - name: Fetch posts
+        env:
+          APIFY_API_KEY: ${{ secrets.APIFY_API_KEY }}
+          X_HANDLE: ${{ vars.X_HANDLE || 'SadettinZ_' }}
+          WINDOW_HOURS: ${{ inputs.hours }}
+          ACCOUNT_FILTER: ${{ inputs.accounts }}
+          REFRESH_ACCOUNTS: ${{ inputs.refresh_accounts }}
+        run: python .twitter-repo/fetch_tweets.py
+      - name: Save to the repo
+        run: |
+          mkdir -p twitter/fetched
+          cp .twitter-repo/data/*.json twitter/fetched/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add twitter/fetched
+          git commit -m "Tweets $(date -u +%Y-%m-%dT%H:%MZ) (run ${{ github.run_number }})" || echo "nothing to commit"
+          git pull -q --rebase origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}

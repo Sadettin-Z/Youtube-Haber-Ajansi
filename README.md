@@ -68,3 +68,6 @@ Actions → "Twitter Haber Ajansı" → Run workflow. `mode=scrape` only downloa
 - Discord message (chunked), with source links per topic.
 - `twitter/reports/YYYY-MM-DD.md` (daily) or `YYYY-MM-DD-7gun.md` (weekly), committed by the workflow.
 - `twitter/tweets.json` — the filtered posts of the last run.
+
+# Twitter Fetch
+Workflow `twitter-fetch.yml`. Runs the code of the [Twitter-Haber-Ajansi](https://github.com/Sadettin-Z/Twitter-Haber-Ajansi) repo with the Apify key of this repo and saves the posts in `twitter/fetched/`. No Gemini and no Discord. The inputs are explained in that repo's README.

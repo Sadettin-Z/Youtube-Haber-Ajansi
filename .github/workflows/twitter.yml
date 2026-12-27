@@ -59,7 +59,7 @@ jobs:
           WINDOW_HOURS: ${{ steps.win.outputs.hours }}
           REFRESH_FOLLOWINGS: ${{ inputs.refresh_followings == true && '1' || '0' }}
           PIPELINE_MODE: ${{ inputs.mode || 'full' }}
-        run: python ${{ inputs.mode == 'probe' && 'twitter_diag.py' || 'twitter_main.py' }}
+        run: python twitter_main.py
       - name: Rapor ve önbelleği repoya kaydet
         if: ${{ always() }}
         run: |

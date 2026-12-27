@@ -1,9 +1,10 @@
 {
  "date": "27.12.2026",
- "since": "2026-12-26T22:34:22+03:00",
- "until": "2026-12-27T22:34:22+03:00",
+ "since": "2026-12-26T22:45:31+03:00",
+ "until": "2026-12-27T22:45:31+03:00",
  "problems": [
-  "The priority account TaKendisiyimBen could not be read: it is private, only followers it has approved can see its posts."
+  "The priority account TaKendisiyimBen could not be read: it is private, only followers it has approved can see its posts.",
+  "Some posts or replies of the priority account AdaletBakanim may be missing."
  ],
  "priority": [
   {
@@ -13,13 +14,2271 @@
    "posts": []
   },
   {
+   "handle": "AdaletBakanim",
+   "since": "2026-12-26T22:45:31+03:00",
+   "complete": false,
+   "posts": [
+    {
+     "id": "2137124317984931853",
+     "handle": "AdaletBakanim",
+     "name": "ERLIK",
+     "text": "2 tane pkklı ve alman nazi trolü koca memleketi ayakta hoplatmış iyi mi? ya özile bile rezil olmayı nasıl becerdiniz be arkadaş?",
+     "url": "https://x.com/AdaletBakanim/status/2137124317984931853",
+     "created_at": "2026-12-27T12:51:57+03:00",
+     "likes": 465,
+     "retweets": 11,
+     "replies": 8,
+     "views": 23181,
+     "links": [],
+     "media": [],
+     "kind": "quote",
+     "reply_to": null,
+     "quoted": null
+    },
+    {
+     "id": "2137124831455789541",
+     "handle": "AdaletBakanim",
+     "name": "ERLIK",
+     "text": "Normalde ifade özgürlüğüne sınırsız inanırım, ama bu sitelerin alayını dava etmelisin @M10 ohne Ausnahme",
+     "url": "https://x.com/AdaletBakanim/status/2137124831455789541",
+     "created_at": "2026-12-27T12:54:00+03:00",
+     "likes": 127,
+     "retweets": 1,
+     "replies": 2,
+     "views": 4188,
+     "links": [],
+     "media": [],
+     "kind": "reply",
+     "reply_to": {
+      "handle": "AdaletBakanim",
+      "text": "2 tane pkklı ve alman nazi trolü koca memleketi ayakta hoplatmış iyi mi? ya özile bile rezil olmayı nasıl becerdiniz be arkadaş?",
+      "url": "https://x.com/AdaletBakanim/status/2137124317984931853",
+      "media": []
+     },
+     "quoted": null
+    }
+   ]
+  },
+  {
    "handle": "cucesiqen",
-   "since": "2026-12-26T22:34:22+03:00",
+   "since": "2026-12-26T22:45:31+03:00",
    "complete": true,
    "posts": []
   }
  ],
- "accounts": 0,
- "accounts_without_posts": [],
- "tweets": []
+ "accounts": 32,
+ "accounts_without_posts": [
+  "AlperCaglar",
+  "DAcemogluMIT",
+  "daronacemogIu",
+  "DrElectrick",
+  "iyf3466",
+  "jahreindota",
+  "karargahabertr",
+  "KocMezunlari",
+  "kocuniversity",
+  "msikkofield",
+  "muratagirel",
+  "nihadagenc",
+  "OdeonHareketi",
+  "OguzhanUgur",
+  "purplebixi",
+  "SelvaDemiralp",
+  "yungdadas"
+ ],
+ "tweets": [
+  {
+   "id": "2137209278532338056",
+   "handle": "ali_hakan_kara",
+   "name": "Hakan Kara",
+   "text": "Yüksek enflasyon gelir dağılımını bozar. Enflasyonla etkin mücadele düzeltir. Son 25 yıllık tecrübemiz bunu net gösteriyor.",
+   "url": "https://x.com/ali_hakan_kara/status/2137209278532338056",
+   "created_at": "2026-12-27T18:29:34+03:00",
+   "likes": 665,
+   "retweets": 50,
+   "replies": 32,
+   "views": 45334,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137236351875498463",
+   "handle": "andmcetin",
+   "name": "And Mehmet Çetin",
+   "text": "1.2 hibrit Stellantis’lerin bayiden çıktıktan hemen sonra yolda kalabildiğini söyleyeli ve sayısız sorunuyla ilgili sizi bilgilendireli 1,5 sene oldu.\n\nBu konu hakkındaki ilk içeriğim: https://andcetin.com/hibrit-puretech-ve-e-dcs6-sorunlar-71/",
+   "url": "https://x.com/andmcetin/status/2137236351875498463",
+   "created_at": "2026-12-27T20:17:08+03:00",
+   "likes": 261,
+   "retweets": 2,
+   "replies": 1,
+   "views": 34734,
+   "is_quote": true,
+   "is_retweet": false,
+   "links": [
+    "https://andcetin.com/hibrit-puretech-ve-e-dcs6-sorunlar-71/"
+   ],
+   "media": [],
+   "thread_parts": 2,
+   "continues": null
+  },
+  {
+   "id": "2136912132969308454",
+   "handle": "erdemataytv1",
+   "name": "Erdem Atay TV",
+   "text": "🎯Yunus Arıncı, Ertan Aydın, Alper Öztürk ve Mustafa Aksu tahliye edildi!\n\n🎯Ertan Aydın'ın tutukluluğunun ardından tüm bilgileri anlatmakla tehdit ederek tahliyesini istediğini anlatmıştık 5 Kasım'da...\n\n📍Fon skandalı derinleşip ortaklarının sayısı arttıkça tehditler ve tahliyeler de artıyor...\n\n📍Fon skandalının bürokrasideki mensupları siyasileri tutsak mı aldı?\n\n@medreyata",
+   "url": "https://x.com/erdemataytv1/status/2136912132969308454",
+   "created_at": "2026-12-26T22:48:49+03:00",
+   "likes": 1067,
+   "retweets": 368,
+   "replies": 23,
+   "views": 23756,
+   "is_quote": true,
+   "is_retweet": false,
+   "links": [],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137102739809145211",
+   "handle": "erdemataytv1",
+   "name": "Erdem Atay TV",
+   "text": "🎯Özel kulis: Tansu Çiller AKP'ye geçeceği ya da cumhurbaşkanı yardımcısı olacağı konuşuluyor...\n\n📍Daha önce de Tansu Çiller Erdoğan'la fotoğraf vermişti ama bu sefer başka...\n📍Tansu Çiller'in AKP'den öne çıkan bir isim olacağı ya da cumhurbaşkanı yardımcısı olacağı konuşuluyor.\n📍'Amerika'nın Gülü' olarak bilinen Tansu Çiller'in, Trump-Erdoğan arasındaki 'iyi giden' ilişkilerin ardından AKP'de görülecek olması bir 'hediye' mi?\n\n@medreyata Programın tamamını izlemek için⤵️\n📍https://www.youtube.com/watch?v=PAPT2LEx530",
+   "url": "https://x.com/erdemataytv1/status/2137102739809145211",
+   "created_at": "2026-12-27T11:26:13+03:00",
+   "likes": 375,
+   "retweets": 64,
+   "replies": 25,
+   "views": 37913,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.youtube.com/watch?v=PAPT2LEx530"
+   ],
+   "media": [
+    "video"
+   ],
+   "thread_parts": 2,
+   "continues": null
+  },
+  {
+   "id": "2137141775999402292",
+   "handle": "erdemataytv1",
+   "name": "Erdem Atay TV",
+   "text": "Canlı yayın başladı\n#Canlı\n\nSöz Rantsal Dönüşüm Mağdurlarında! | Beton Lobisi İstanbul’u Yutuyor | Engin Balım-Esen Erol | 27.12.2026\n@enginbalim \n\n\"BETON LOBİSİ İSTANBUL'U YUTUYOR!\"\n\nCanlı yayın için⤵️\n📍https://youtube.com/live/GEgA758d9yo?feature=share",
+   "url": "https://x.com/erdemataytv1/status/2137141775999402292",
+   "created_at": "2026-12-27T14:01:20+03:00",
+   "likes": 55,
+   "retweets": 16,
+   "replies": 2,
+   "views": 2740,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://youtube.com/live/GEgA758d9yo?feature=share"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2136914949762871693",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Rusya’da cepheden kaçan asker anlattı: Hayatta kalmanın bedeli 60 bin dolar\nhttps://gazeteoksijen.com/dunya/rusyada-cepheden-kacan-asker-anlatti-hayatta-kalmanin-bedeli-60-bin-dolar-300900",
+   "url": "https://x.com/GazeteOksijen/status/2136914949762871693",
+   "created_at": "2026-12-26T23:00:00+03:00",
+   "likes": 8,
+   "retweets": 0,
+   "replies": 0,
+   "views": 3472,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/rusyada-cepheden-kacan-asker-anlatti-hayatta-kalmanin-bedeli-60-bin-dolar-300900"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2136922500898705742",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "MHP MYK üyesi Mesut Gönül hayatını kaybetti\nhttps://gazeteoksijen.com/turkiye/mhp-myk-uyesi-mesut-gonul-hayatini-kaybetti-300901",
+   "url": "https://x.com/GazeteOksijen/status/2136922500898705742",
+   "created_at": "2026-12-26T23:30:00+03:00",
+   "likes": 0,
+   "retweets": 0,
+   "replies": 0,
+   "views": 3594,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/turkiye/mhp-myk-uyesi-mesut-gonul-hayatini-kaybetti-300901"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2136942669045567626",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Lübnan'daki protestolar uçuşları durdurdu\nhttps://gazeteoksijen.com/dunya/lubnandaki-protestolar-ucuslari-durdurdu-300903",
+   "url": "https://x.com/GazeteOksijen/status/2136942669045567626",
+   "created_at": "2026-12-27T00:50:09+03:00",
+   "likes": 0,
+   "retweets": 0,
+   "replies": 0,
+   "views": 3130,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/lubnandaki-protestolar-ucuslari-durdurdu-300903"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137068921475702867",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "İsrail'de Eisenkot'tan acil güvenlik toplantısı: Netanyahu'nun iktidarı kaybetmesinin ardından sokaklar durulmuyor\nhttps://gazeteoksijen.com/dunya/israilde-eisenkottan-acil-guvenlik-toplantisi-netanyahunun-iktidari-kaybetmesinin-ardindan-sokaklar-durulmuyor-300904",
+   "url": "https://x.com/GazeteOksijen/status/2137068921475702867",
+   "created_at": "2026-12-27T09:11:50+03:00",
+   "likes": 7,
+   "retweets": 1,
+   "replies": 1,
+   "views": 2311,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/israilde-eisenkottan-acil-guvenlik-toplantisi-netanyahunun-iktidari-kaybetmesinin-ardindan-sokaklar-durulmuyor-300904"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137078817525010794",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "EPDK doğal gaz piyasasında 2027'de ödenecek katılma payı oranını belirledi\n\nhttps://gazeteoksijen.com/ekonomi/epdk-dogal-gaz-piyasasinda-2027de-odenecek-katilma-payi-oranini-belirledi-300907",
+   "url": "https://x.com/GazeteOksijen/status/2137078817525010794",
+   "created_at": "2026-12-27T09:51:09+03:00",
+   "likes": 3,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2281,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/ekonomi/epdk-dogal-gaz-piyasasinda-2027de-odenecek-katilma-payi-oranini-belirledi-300907"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137083558951014442",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Ankara'da bugün bazı yollar trafiğe kapatılacak\n\nhttps://gazeteoksijen.com/turkiye/ankarada-bugun-bazi-yollar-trafige-kapatilacak-300910",
+   "url": "https://x.com/GazeteOksijen/status/2137083558951014442",
+   "created_at": "2026-12-27T10:10:00+03:00",
+   "likes": 3,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2620,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/turkiye/ankarada-bugun-bazi-yollar-trafige-kapatilacak-300910"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137083725515215058",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Sırbistan'da Vucic sonrası dönem: Öğrenci hareketi bu kez cumhurbaşkanlığı için sandık başında\nhttps://gazeteoksijen.com/dunya/sirbistanda-vucic-sonrasi-donem-ogrenci-hareketi-bu-kez-cumhurbaskanligi-icin-sandik-basinda-300905",
+   "url": "https://x.com/GazeteOksijen/status/2137083725515215058",
+   "created_at": "2026-12-27T10:10:39+03:00",
+   "likes": 2,
+   "retweets": 1,
+   "replies": 0,
+   "views": 2177,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/sirbistanda-vucic-sonrasi-donem-ogrenci-hareketi-bu-kez-cumhurbaskanligi-icin-sandik-basinda-300905"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137084817372311908",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Dünya Spor Zirvesi, yarın Dubai'de başlayacak\n\nhttps://gazeteoksijen.com/spor/dunya-spor-zirvesi-yarin-dubaide-baslayacak-300908",
+   "url": "https://x.com/GazeteOksijen/status/2137084817372311908",
+   "created_at": "2026-12-27T10:15:00+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2105,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/spor/dunya-spor-zirvesi-yarin-dubaide-baslayacak-300908"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137088167610384447",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "BBC: İsrail suikatından endişenen Türkiye, Hamas liderini koruma altına aldı\nhttps://gazeteoksijen.com/dunya/filistinli-yetkili-bbcye-konustu-israil-suikatindan-endisenen-turkiye-hamas-liderini-koruma-altina-aldi-300913",
+   "url": "https://x.com/GazeteOksijen/status/2137088167610384447",
+   "created_at": "2026-12-27T10:28:18+03:00",
+   "likes": 5,
+   "retweets": 0,
+   "replies": 1,
+   "views": 2588,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/filistinli-yetkili-bbcye-konustu-israil-suikatindan-endisenen-turkiye-hamas-liderini-koruma-altina-aldi-300913"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137088595689160850",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "\"2 milyar insan YouTube’da, çünkü hepsi kendine göre bir şey buluyor.\"\nLulu Garcia-Navaroo, YouTube CEO'su Neal Mohan ile konuştu\n\nÜnlü YouTuber Mr. Beast’in hesabına göre bütün insanlık uyanık olduğu saatlerin yüzde 2’sini YouTube’da geçiriyor. Platformun hakimiyetini CEO’su Mohan anlattı.\n\nLulu Garcia-Navaroo'nun Neal Mohan ile röportajı Turning Points’te.\n\nhttps://gazeteoksijen.com/turning-points/2-milyar-insan-youtubeda-cunku-hepsi-kendine-gore-bir-sey-buluyor-300734",
+   "url": "https://x.com/GazeteOksijen/status/2137088595689160850",
+   "created_at": "2026-12-27T10:30:01+03:00",
+   "likes": 0,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2408,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/turning-points/2-milyar-insan-youtubeda-cunku-hepsi-kendine-gore-bir-sey-buluyor-300734"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137092366984962302",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "“Avengers: Doomsday” Noel'de de zirveyi bırakmadı: Hasılatı 642 milyon dolara koşuyor\n\nhttps://gazeteoksijen.com/o2/avengers-doomsday-noelde-de-zirveyi-birakmadi-hasilati-642-milyon-dolara-kosuyor-300909",
+   "url": "https://x.com/GazeteOksijen/status/2137092366984962302",
+   "created_at": "2026-12-27T10:45:00+03:00",
+   "likes": 3,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2207,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/o2/avengers-doomsday-noelde-de-zirveyi-birakmadi-hasilati-642-milyon-dolara-kosuyor-300909"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137096143519572257",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Kripto devi Coinbase'e siber saldırı: \"Küçük bir miktar\" çalındı, müşteri fonları etkilenmedi\n\nhttps://gazeteoksijen.com/ekonomi/kripto-devi-coinbasee-siber-saldiri-kucuk-bir-miktar-calindi-musteri-fonlari-etkilenmedi-300914",
+   "url": "https://x.com/GazeteOksijen/status/2137096143519572257",
+   "created_at": "2026-12-27T11:00:00+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2227,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/ekonomi/kripto-devi-coinbasee-siber-saldiri-kucuk-bir-miktar-calindi-musteri-fonlari-etkilenmedi-300914"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137098475602895240",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "2026'yı şekillendiren 26 popüler kültür olayı\n\nhttps://gazeteoksijen.com/o2/2026yi-sekillendiren-26-populer-kultur-olayi-300550",
+   "url": "https://x.com/GazeteOksijen/status/2137098475602895240",
+   "created_at": "2026-12-27T11:09:16+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2150,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/o2/2026yi-sekillendiren-26-populer-kultur-olayi-300550"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137105367775814077",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Lübnan'da Hizbullah ile hükümet karşı karşıya: İsrail, Hizbullah'ın en üst düzey askeri komutanını öldürdü\nhttps://gazeteoksijen.com/dunya/lubnanda-hizbullah-ile-hukumet-karsi-karsiya-israil-hizbullahin-en-ust-duzey-askeri-komutanini-oldurdu-300906",
+   "url": "https://x.com/GazeteOksijen/status/2137105367775814077",
+   "created_at": "2026-12-27T11:36:39+03:00",
+   "likes": 3,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2348,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/lubnanda-hizbullah-ile-hukumet-karsi-karsiya-israil-hizbullahin-en-ust-duzey-askeri-komutanini-oldurdu-300906"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137107467775455608",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Ethan Hawke, Oksijen'e konuştu: \n\n\"Ortak bir hakikatimiz yoksa sağlam zeminde yürümek çok zor\"\n\nhttps://gazeteoksijen.com/o2/ethan-hawke-ortak-bir-hakikatimiz-yoksa-saglam-zeminde-yurumek-cok-zor-300916",
+   "url": "https://x.com/GazeteOksijen/status/2137107467775455608",
+   "created_at": "2026-12-27T11:45:00+03:00",
+   "likes": 4,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2368,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/o2/ethan-hawke-ortak-bir-hakikatimiz-yoksa-saglam-zeminde-yurumek-cok-zor-300916"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137111130350981497",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Bahçeli'den 11 maddelik “2027 Türk Barışı” vizyonu: Kudüs Paktı ve Küresel Barış Komisyonu önerisi\nhttps://gazeteoksijen.com/turkiye/bahceliden-11-maddelik-2027-turk-barisi-vizyonu-kudus-pakti-ve-kuresel-baris-komisyonu-onerisi-300918",
+   "url": "https://x.com/GazeteOksijen/status/2137111130350981497",
+   "created_at": "2026-12-27T11:59:33+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2272,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/turkiye/bahceliden-11-maddelik-2027-turk-barisi-vizyonu-kudus-pakti-ve-kuresel-baris-komisyonu-onerisi-300918"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137118877868003382",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Fenerbahçe'de yaprak dökümü: \nAziz Yıldırım-Emre Belözoğlu zirvesinden 7 futbolcu için ayrılık kararı çıktı\nhttps://gazeteoksijen.com/spor/fenerbahcede-yaprak-dokumu-aziz-yildirim-emre-belozoglu-zirvesinden-7-futbolcu-icin-ayrilik-karari-cikti-300919",
+   "url": "https://x.com/GazeteOksijen/status/2137118877868003382",
+   "created_at": "2026-12-27T12:30:20+03:00",
+   "likes": 8,
+   "retweets": 1,
+   "replies": 3,
+   "views": 11694,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/spor/fenerbahcede-yaprak-dokumu-aziz-yildirim-emre-belozoglu-zirvesinden-7-futbolcu-icin-ayrilik-karari-cikti-300919"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137133257439260728",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Yılbaşında izlenebilecek en iyi 10 film\n\nhttps://gazeteoksijen.com/o2/yilbasinda-izlenebilecek-en-iyi-10-film-300915",
+   "url": "https://x.com/GazeteOksijen/status/2137133257439260728",
+   "created_at": "2026-12-27T13:27:29+03:00",
+   "likes": 0,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2238,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/o2/yilbasinda-izlenebilecek-en-iyi-10-film-300915"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137137496198922300",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Mutlu ve sağlıklı bir ilişkinin sırrı: \n2026'nın en iyi 6 ilişki tavsiyesi\n(via @nytimes)\nhttps://gazeteoksijen.com/new-york-times/mutlu-ve-saglikli-bir-iliskinin-sirri-2026nin-en-iyi-6-iliski-tavsiyesi-300925",
+   "url": "https://x.com/GazeteOksijen/status/2137137496198922300",
+   "created_at": "2026-12-27T13:44:19+03:00",
+   "likes": 1,
+   "retweets": 1,
+   "replies": 1,
+   "views": 2326,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/new-york-times/mutlu-ve-saglikli-bir-iliskinin-sirri-2026nin-en-iyi-6-iliski-tavsiyesi-300925"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137141463226192076",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "\"The Hobbit\"in nadir bir baskısı 5 bin 200 sterline satıldı\n\nhttps://gazeteoksijen.com/o2/the-hobbitin-nadir-bir-baskisi-5-bin-200-sterline-satildi-300922",
+   "url": "https://x.com/GazeteOksijen/status/2137141463226192076",
+   "created_at": "2026-12-27T14:00:05+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2211,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/o2/the-hobbitin-nadir-bir-baskisi-5-bin-200-sterline-satildi-300922"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137145216796590210",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "\"Aslında belirsizliği hiç sevmem.\"\nDünya sıralamasında 60. sırada yer alan tenisçimiz Zeynep Sönmez\n\n11 Ocak’ta başlayacak olan Avustralya Açık öncesi, dünya sıralamasında 60. sırada yer alan tenisçimiz Zeynep Sönmez’le İtalya’da, Bordighera’daki kış kampında iki gün geçirdik. “ChatGPT’ye yazsanız kolaylıkla bulamayacağınız” yanıtlar verdi Zeynep. “Aslında karakterime çok ters bir iş yapıyorum” diyor. “Her şey net olsun isterim. Oysa haftaya sıralamamın ne olacağını bilmiyorum”.\n\nBanu Yelkovan'ın Zeynep Sönmez ile röportajı Oksijen’de.\n\nhttps://gazeteoksijen.com/yazarlar/banu-yelkovan/zeynep-sonmez-aslinda-belirsizligi-hic-sevmem-300692",
+   "url": "https://x.com/GazeteOksijen/status/2137145216796590210",
+   "created_at": "2026-12-27T14:15:00+03:00",
+   "likes": 12,
+   "retweets": 1,
+   "replies": 0,
+   "views": 3015,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/yazarlar/banu-yelkovan/zeynep-sonmez-aslinda-belirsizligi-hic-sevmem-300692"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137148130218967113",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Şirketlerin yaptığı beş büyük hata: Genç çalışanlar ofisten ne bekliyor?\nhttps://gazeteoksijen.com/ekonomi/sirketlerin-yaptigi-bes-buyuk-hata-genc-calisanlar-ofisten-ne-bekliyor-300927",
+   "url": "https://x.com/GazeteOksijen/status/2137148130218967113",
+   "created_at": "2026-12-27T14:26:35+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2260,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/ekonomi/sirketlerin-yaptigi-bes-buyuk-hata-genc-calisanlar-ofisten-ne-bekliyor-300927"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137152765868876108",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Yeni nesil için yeni bir Harry Potter: Büyücülük dünyası nasıl tasarlandı?\n\nhttps://gazeteoksijen.com/new-york-times/yeni-nesil-icin-yeni-bir-harry-potter-buyuculuk-dunyasi-nasil-tasarlandi-300926",
+   "url": "https://x.com/GazeteOksijen/status/2137152765868876108",
+   "created_at": "2026-12-27T14:45:00+03:00",
+   "likes": 1,
+   "retweets": 2,
+   "replies": 0,
+   "views": 2063,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/new-york-times/yeni-nesil-icin-yeni-bir-harry-potter-buyuculuk-dunyasi-nasil-tasarlandi-300926"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137166380927680875",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Toplam kayıp 404,9 milyar dolar: İşte 2026'nın en çok servet kaybeden 15 milyarderi\nhttps://gazeteoksijen.com/ekonomi/toplam-kayip-404-9-milyar-dolar-iste-2026nin-en-cok-servet-kaybeden-15-milyarderi-300930",
+   "url": "https://x.com/GazeteOksijen/status/2137166380927680875",
+   "created_at": "2026-12-27T15:39:06+03:00",
+   "likes": 0,
+   "retweets": 0,
+   "replies": 0,
+   "views": 1977,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/ekonomi/toplam-kayip-404-9-milyar-dolar-iste-2026nin-en-cok-servet-kaybeden-15-milyarderi-300930"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137171857518612555",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Bakırhan'dan Demirtaş'ın olası cumhurbaşkanı adaylığına ilişkin açıklama\n\nhttps://gazeteoksijen.com/turkiye/bakirhandan-demirtasin-olasi-cumhurbaskani-adayligina-iliskin-aciklama-300931",
+   "url": "https://x.com/GazeteOksijen/status/2137171857518612555",
+   "created_at": "2026-12-27T16:00:52+03:00",
+   "likes": 5,
+   "retweets": 1,
+   "replies": 0,
+   "views": 3386,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/turkiye/bakirhandan-demirtasin-olasi-cumhurbaskani-adayligina-iliskin-aciklama-300931"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137177188063408479",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Özbekistan'ın 'veliahtı' Mirziyoyeva'nın Kâbe ziyareti tepki çekti: Polis eşliğinde gezip, klip çekti\nhttps://gazeteoksijen.com/dunya/ozbekistanin-veliahti-mirziyoyevanin-kabe-ziyareti-tepki-cekti-polis-esliginde-gezip-klip-cekti-300929",
+   "url": "https://x.com/GazeteOksijen/status/2137177188063408479",
+   "created_at": "2026-12-27T16:22:03+03:00",
+   "likes": 4,
+   "retweets": 0,
+   "replies": 0,
+   "views": 3315,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/ozbekistanin-veliahti-mirziyoyevanin-kabe-ziyareti-tepki-cekti-polis-esliginde-gezip-klip-cekti-300929"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137191273476096295",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Konya'da çöken bina için ilk bilikişi raporu: “Doğabilecek sorumluluk tarafıma aittir” ifadesine dikkat çekildi\nhttps://gazeteoksijen.com/turkiye/konyada-coken-bina-icin-ilk-bilikisi-raporu-dogabilecek-sorumluluk-tarafima-aittir-ifadesine-dikkat-cekildi-300934",
+   "url": "https://x.com/GazeteOksijen/status/2137191273476096295",
+   "created_at": "2026-12-27T17:18:01+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2062,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/turkiye/konyada-coken-bina-icin-ilk-bilikisi-raporu-dogabilecek-sorumluluk-tarafima-aittir-ifadesine-dikkat-cekildi-300934"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137193401514959069",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Fetih siyasetinin ardındaki felsefe: \nTrump'ın emperyal vizyonunun fikir mimarı Marco Rubio\n(via @nytimes)\nhttps://gazeteoksijen.com/new-york-times/fetih-siyasetinin-ardindaki-felsefe-trumpin-emperyal-vizyonunun-fikir-mimari-marco-rubio-300933",
+   "url": "https://x.com/GazeteOksijen/status/2137193401514959069",
+   "created_at": "2026-12-27T17:26:28+03:00",
+   "likes": 0,
+   "retweets": 0,
+   "replies": 0,
+   "views": 1963,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/new-york-times/fetih-siyasetinin-ardindaki-felsefe-trumpin-emperyal-vizyonunun-fikir-mimari-marco-rubio-300933"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137194290698952788",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Süper El Nino’ya karşı 2027 alarmı\nColumbia Üniversitesi profesörü Jeffrey Shaman yazdı\n\nİklim modelleri bu kez neredeyse aynı şeyi söylüyor. Aşırı sıcaklar 2027’yi zor bir yıla dönüştürebilir. Columbia Üniversitesi profesörüne göre hazırlanmak için hala vaktimiz var.\n\nJeffrey Shaman'ın kaleme aldığı yazı Turning Points’te.\n\nhttps://gazeteoksijen.com/turning-points/super-el-ninoya-karsi-2027-alarmi-300711",
+   "url": "https://x.com/GazeteOksijen/status/2137194290698952788",
+   "created_at": "2026-12-27T17:30:00+03:00",
+   "likes": 4,
+   "retweets": 2,
+   "replies": 0,
+   "views": 2084,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/turning-points/super-el-ninoya-karsi-2027-alarmi-300711"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137196503764525324",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Fenerbahçe, Mert Hakan Yandaş ile yollarını ayırdı\n\nhttps://gazeteoksijen.com/spor/fenerbahce-mert-hakan-yandas-ile-yollarini-ayirdi-300936",
+   "url": "https://x.com/GazeteOksijen/status/2137196503764525324",
+   "created_at": "2026-12-27T17:38:48+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2545,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/spor/fenerbahce-mert-hakan-yandas-ile-yollarini-ayirdi-300936"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137207628337959415",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Rusya Devlet Başkanı Putin: Trump'a güveniyorum, umarım o da bana güveniyordur https://gazeteoksijen.com/dunya/rusya-devlet-baskani-putin-trumpa-guveniyorum-umarim-o-da-bana-guveniyordur-300938",
+   "url": "https://x.com/GazeteOksijen/status/2137207628337959415",
+   "created_at": "2026-12-27T18:23:00+03:00",
+   "likes": 2,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2060,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/rusya-devlet-baskani-putin-trumpa-guveniyorum-umarim-o-da-bana-guveniyordur-300938"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137213163724849304",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Paris'teki eylemlerde 28 kişi gözaltına alındı https://gazeteoksijen.com/dunya/paristeki-eylemlerde-28-kisi-gozaltina-alindi-300939",
+   "url": "https://x.com/GazeteOksijen/status/2137213163724849304",
+   "created_at": "2026-12-27T18:45:00+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 1964,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/paristeki-eylemlerde-28-kisi-gozaltina-alindi-300939"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137216946475331739",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Süper Lig’in alternatif evrenleri... Yiğit Cem Hoşoğlu yazdı https://gazeteoksijen.com/super-lig/super-ligin-alternatif-evrenleri-300940",
+   "url": "https://x.com/GazeteOksijen/status/2137216946475331739",
+   "created_at": "2026-12-27T19:00:02+03:00",
+   "likes": 7,
+   "retweets": 2,
+   "replies": 0,
+   "views": 2123,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/super-lig/super-ligin-alternatif-evrenleri-300940"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137224493126885873",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Afganistan: Pakistan'ın gerilimin çözülmesine yönelik talepleri 'kabul edilemez' https://gazeteoksijen.com/dunya/afganistan-pakistanin-talepleri-kabul-edilemez-300941",
+   "url": "https://x.com/GazeteOksijen/status/2137224493126885873",
+   "created_at": "2026-12-27T19:30:01+03:00",
+   "likes": 0,
+   "retweets": 0,
+   "replies": 0,
+   "views": 1855,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/afganistan-pakistanin-talepleri-kabul-edilemez-300941"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137232041510920208",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Futbol, basketbol ve voleybol dışında 2026: Tarihe geçen 10 başarı... Onat Çakır yazdı https://gazeteoksijen.com/spor/futbol-basketbol-ve-voleybol-disinda-2026-tarihe-gecen-10-basari-300942",
+   "url": "https://x.com/GazeteOksijen/status/2137232041510920208",
+   "created_at": "2026-12-27T20:00:01+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 1857,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/spor/futbol-basketbol-ve-voleybol-disinda-2026-tarihe-gecen-10-basari-300942"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137235812278263915",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "SK Hynix üretimi hızlandırdı: Bellek çiplerinde dengeler değişiyor https://gazeteoksijen.com/bilim-ve-teknoloji/sk-hynix-uretimi-hizlandirdi-bellek-ciplerinde-dengeler-degisiyor-300943",
+   "url": "https://x.com/GazeteOksijen/status/2137235812278263915",
+   "created_at": "2026-12-27T20:15:00+03:00",
+   "likes": 2,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2070,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/bilim-ve-teknoloji/sk-hynix-uretimi-hizlandirdi-bellek-ciplerinde-dengeler-degisiyor-300943"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137239590922809598",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "iPhone artık ‘sağlık yaşınızı’ söylüyor\n\nApple’ın iOS 27.3 ile gelen yeni uygulaması, Watch ve iPhone’un ortaklığıyla çalışıyor, 8 farklı sağlık göstergesini kullanarak sağlık yaşınızı hesaplıyor. Ayrıca telefonun kamerasını kullanarak vücudun ve eklemlerin hareketini analiz ediyor, kas kuvveti, denge ve esneklik testleri yapılmasına imkan sağlıyor.\n\nDetaylar Oksijen’de.\n\nhttps://gazeteoksijen.com/bilim-ve-teknoloji/iphone-artik-saglik-yasinizi-soyluyor-300706",
+   "url": "https://x.com/GazeteOksijen/status/2137239590922809598",
+   "created_at": "2026-12-27T20:30:01+03:00",
+   "likes": 4,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2395,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/bilim-ve-teknoloji/iphone-artik-saglik-yasinizi-soyluyor-300706"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137243362373619963",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Özgür Çelik: 360 derecelik saldırıya 360 derecelik bir direnişle ve mücadeleyle yanıt veriyoruz https://gazeteoksijen.com/turkiye/ozgur-celik-360-derecelik-saldiriya-360-derecelik-bir-direnisle-ve-mucadeleyle-yanit-veriyoruz-300945",
+   "url": "https://x.com/GazeteOksijen/status/2137243362373619963",
+   "created_at": "2026-12-27T20:45:00+03:00",
+   "likes": 11,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2160,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/turkiye/ozgur-celik-360-derecelik-saldiriya-360-derecelik-bir-direnisle-ve-mucadeleyle-yanit-veriyoruz-300945"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137247144964669682",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Almanya'nın önde gelen hacker grubu CCC siber saldırının hedefi oldu https://gazeteoksijen.com/dunya/almanyanin-onde-gelen-hacker-grubu-siber-saldirinin-hedefi-oldu-300946",
+   "url": "https://x.com/GazeteOksijen/status/2137247144964669682",
+   "created_at": "2026-12-27T21:00:02+03:00",
+   "likes": 2,
+   "retweets": 2,
+   "replies": 1,
+   "views": 2073,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/almanyanin-onde-gelen-hacker-grubu-siber-saldirinin-hedefi-oldu-300946"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137254687619358908",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Sırbistan'da yeni dönem: Rusya ile ilişkiler bıçak sırtında (via @nytimes) https://gazeteoksijen.com/financial-times/sirbistanda-yeni-donem-rusya-ile-iliskiler-bicak-sirtinda-300947",
+   "url": "https://x.com/GazeteOksijen/status/2137254687619358908",
+   "created_at": "2026-12-27T21:30:00+03:00",
+   "likes": 2,
+   "retweets": 0,
+   "replies": 0,
+   "views": 1831,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/financial-times/sirbistanda-yeni-donem-rusya-ile-iliskiler-bicak-sirtinda-300947"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137262242227757319",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "İsviçreli tekstil makinesi üreticisi Rieter, Almanya'daki tesisinde yaklaşık 100 kişiyi işten çıkaracak https://gazeteoksijen.com/ekonomi/rieter-almanyadaki-tesisinde-yaklasik-100-kisiyi-isten-cikaracak-300950",
+   "url": "https://x.com/GazeteOksijen/status/2137262242227757319",
+   "created_at": "2026-12-27T22:00:01+03:00",
+   "likes": 1,
+   "retweets": 1,
+   "replies": 0,
+   "views": 1614,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/ekonomi/rieter-almanyadaki-tesisinde-yaklasik-100-kisiyi-isten-cikaracak-300950"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137268895140421787",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Sırbistan'daki erken cumhurbaşkanı seçiminde sandıklar kapandı https://gazeteoksijen.com/dunya/sirbistandaki-erken-cumhurbaskani-seciminde-sandiklar-kapandi-300955",
+   "url": "https://x.com/GazeteOksijen/status/2137268895140421787",
+   "created_at": "2026-12-27T22:26:27+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 1304,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/dunya/sirbistandaki-erken-cumhurbaskani-seciminde-sandiklar-kapandi-300955"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137269788221014040",
+   "handle": "GazeteOksijen",
+   "name": "Oksijen",
+   "text": "Çin, ABD'ye yönelik ticaret soruşturmalarını tamamladı: Sonuçlar açıklanmadı https://gazeteoksijen.com/ekonomi/cin-abdye-yonelik-ticaret-sorusturmalarini-tamamladi-sonuclar-aciklanmadi-300951",
+   "url": "https://x.com/GazeteOksijen/status/2137269788221014040",
+   "created_at": "2026-12-27T22:30:00+03:00",
+   "likes": 0,
+   "retweets": 0,
+   "replies": 0,
+   "views": 1092,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://gazeteoksijen.com/ekonomi/cin-abdye-yonelik-ticaret-sorusturmalarini-tamamladi-sonuclar-aciklanmadi-300951"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137053234061545748",
+   "handle": "GurkanEngin_",
+   "name": "Gürkan Engin",
+   "text": "\"Adalet, eşit davranmak değil, herkese hak ettiğini vermektir\" diyerek, kimin neyi hak ettiğine hevanıza göre karar verebilirsiniz.\n\nNisa 135 bu yüzden (mealen) adil olup hevanıza uymayın, eşit olun diyor. Ama KIST ve ADALET aynı kelimeyle çevrilince bu önemli uyarı kayboluyor.",
+   "url": "https://x.com/GurkanEngin_/status/2137053234061545748",
+   "created_at": "2026-12-27T08:09:30+03:00",
+   "likes": 61,
+   "retweets": 6,
+   "replies": 6,
+   "views": 4623,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137106171786142131",
+   "handle": "haskologlu",
+   "name": "ibrahim Haskoloğlu",
+   "text": "Ankara'da bir cadde üzerindeki işletmeler, 3 şeritli yolun bir şeridini müşterilerin araçlarına park yeri olarak ayırdı.\n\nBu memleket böyle giderse Hindistan’a dönecek. Herkes kafasına göre kural yaratmış. Yazık.",
+   "url": "https://x.com/haskologlu/status/2137106171786142131",
+   "created_at": "2026-12-27T11:39:51+03:00",
+   "likes": 14560,
+   "retweets": 1661,
+   "replies": 623,
+   "views": 715239,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "video"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137111906989011161",
+   "handle": "haskologlu",
+   "name": "ibrahim Haskoloğlu",
+   "text": "Elektrik faturası aylık ortalama 820 TL'nin üzerinde gelen aboneler, yeni yılda devlet desteğinden yararlanamayacak. (Ekonomim Gazetesi)\n\n• Yıllık 3 bin kWh tüketim sınırı uygulanacak.\n\n• Bundan 6.5 milyon abonenin etkilenmesi bekleniyor etkilenecek.\n\n• Tüketim sınırını aşan aboneler 2 ay sonra destekten çıkarılacak.",
+   "url": "https://x.com/haskologlu/status/2137111906989011161",
+   "created_at": "2026-12-27T12:02:38+03:00",
+   "likes": 3313,
+   "retweets": 333,
+   "replies": 605,
+   "views": 653826,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137115268002238930",
+   "handle": "haskologlu",
+   "name": "ibrahim Haskoloğlu",
+   "text": "Bu ay doğalgaz faturanız ne kadar geldi?",
+   "url": "https://x.com/haskologlu/status/2137115268002238930",
+   "created_at": "2026-12-27T12:16:00+03:00",
+   "likes": 2265,
+   "retweets": 79,
+   "replies": 1206,
+   "views": 648047,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137156896385626273",
+   "handle": "haskologlu",
+   "name": "ibrahim Haskoloğlu",
+   "text": "Kemal Kılıçdaroğlu, CHP’nin anketlerdeki oy oranı hakkında: \n\n• “Bir ara %7 dediler, şu anda %10 diyorlar.\n\n• Ama çok hızlı toparlanıyoruz, eski pozisyonumuza süratli bir şekilde geleceğiz. \n\n• Bir dip dalga geliyor.”",
+   "url": "https://x.com/haskologlu/status/2137156896385626273",
+   "created_at": "2026-12-27T15:01:25+03:00",
+   "likes": 495,
+   "retweets": 23,
+   "replies": 469,
+   "views": 198315,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137181351379927186",
+   "handle": "haskologlu",
+   "name": "ibrahim Haskoloğlu",
+   "text": "Ankara'da yolu ve şeridi işgal eden işletmelerin dubaları ekipler tarafından kaldırıldı.\n\nMuhtemelen ilerleyen dönemlerde yine koyarlar. Bunlara ağır yaptırımlar gelmediği sürece hiçbir şey değişmez.",
+   "url": "https://x.com/haskologlu/status/2137181351379927186",
+   "created_at": "2026-12-27T16:38:35+03:00",
+   "likes": 6002,
+   "retweets": 316,
+   "replies": 173,
+   "views": 205144,
+   "is_quote": true,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137196843461189800",
+   "handle": "haskologlu",
+   "name": "ibrahim Haskoloğlu",
+   "text": "🔴#SONDAKİKA | İstanbul, Tuzla'da faaliyet gösteren hayvanat bahçesine denetim gerçekleştirildi.\n\nHayvanların sağlıklarının korunması amacıyla uygun şartlara sahip 'başka tesislere nakledilmesine karar verildi ve tesise ceza kesildi.'\n\nDoğa Koruma ve Millî Parklar Genel Müdürlüğünün kapsamlı olarak gerçekleştirdiği denetimler sonucunda:\n\n• Hayvanların barındırılma koşulları,\n\n• Sağlık ve refah durumları ile halk sağlığı ve güvenliği bakımından ilgili mevzuata aykırılıklar tespit edildi.\n\n• Hayvanların refahlarının olumsuz etkilendiği tespit edildi ve gerekli koşullar sağlanıncaya kadar sağlık ve refahlarının korunması amacıyla, uygun şartlara sahip başka tesislere nakledilmesine karar verildi.\n\n• Ayrıca, tesis hakkında 5199 sayılı Hayvanları Koruma Kanunu uyarınca idari para cezası uygulanmasına yönelik tutanaklar düzenlendi.",
+   "url": "https://x.com/haskologlu/status/2137196843461189800",
+   "created_at": "2026-12-27T17:40:09+03:00",
+   "likes": 3201,
+   "retweets": 253,
+   "replies": 134,
+   "views": 251180,
+   "is_quote": true,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137097336631222537",
+   "handle": "jeandpardaillan",
+   "name": "Emrah Safa Gürkan",
+   "text": "Bu hafta Odyseia destanının 20. yüzyıl Balkanlarına nasıl uyarlandığını konuşuyoruz. \n\nHarvey Keitel'in üç film bobininin peşinde koşarken aslında Balkan halklarının kaybettiği o ilk masum bakışı aradığından bahsediyoruz. \n\nVe soruyoruz: Nolan'ın başaramadığını Angelopoulos nasıl kotardı? \n\nKaçırmayın: https://www.youtube.com/watch?v=7rPqRaVUbEc",
+   "url": "https://x.com/jeandpardaillan/status/2137097336631222537",
+   "created_at": "2026-12-27T11:04:45+03:00",
+   "likes": 229,
+   "retweets": 7,
+   "replies": 6,
+   "views": 24065,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.youtube.com/watch?v=7rPqRaVUbEc"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2136974457587527762",
+   "handle": "KantanNewsX",
+   "name": "kantan.news",
+   "text": "İsrail ordusu, 26 Aralık 2026'da Beyrut yakınlarında düzenlediği hava saldırısında Hizbullah Genelkurmay Başkanı Bilal Ebu İsa'yı hedef aldığını bildirdi. Bölgede güvenlik alarmı en üst seviyeye çıkarıldı.\n\nHaberin detayı bu linkte: https://kantan.news/haber/israil-ordusu-lubnanda-duzenledigi-hava-saldirisinda-hizbullah-genelkurmay-baskanini-hedef-aldi",
+   "url": "https://x.com/KantanNewsX/status/2136974457587527762",
+   "created_at": "2026-12-27T02:56:28+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 1,
+   "views": 359,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://kantan.news/haber/israil-ordusu-lubnanda-duzenledigi-hava-saldirisinda-hizbullah-genelkurmay-baskanini-hedef-aldi"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 2,
+   "continues": null
+  },
+  {
+   "id": "2137174287928668238",
+   "handle": "KantanNewsX",
+   "name": "kantan.news",
+   "text": "MiniMax, M4 yapay zeka modeli ve yerli EDA yazılımlarıyla 55nm yapay zeka hızlandırıcısı tasarladı. FPGA üzerinde test edilen amaca özel dikkat çipi, Nvidia RTX PRO 6000'e kıyasla 7,86 kata kadar daha yüksek enerji verimliliği sergili...\n\nHaberin detayı: https://kantan.news/haber/minimax-m4-yerli-eda-araclariyla-55nm-yapay-zeka-hizlandirici-tasarladi",
+   "url": "https://x.com/KantanNewsX/status/2137174287928668238",
+   "created_at": "2026-12-27T16:10:31+03:00",
+   "likes": 0,
+   "retweets": 0,
+   "replies": 0,
+   "views": 283,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://kantan.news/haber/minimax-m4-yerli-eda-araclariyla-55nm-yapay-zeka-hizlandirici-tasarladi"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137196948444581899",
+   "handle": "KantanNewsX",
+   "name": "kantan.news",
+   "text": "Nvidia, sınır yapay zeka modelleri geliştireceğini ve çiplerini satmak yerine kiralayacağını açıkladı. Nemotron modelleri ve donanım kiralama stratejisiyle devasa düzenli gelir hedefleniyor.\n\nHaberin detayı: https://kantan.news/haber/nvidia-donanim-satisindan-model-gelistiriciligine-ve-cip-kiralamaya-geciyor",
+   "url": "https://x.com/KantanNewsX/status/2137196948444581899",
+   "created_at": "2026-12-27T17:40:34+03:00",
+   "likes": 0,
+   "retweets": 0,
+   "replies": 0,
+   "views": 192,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://kantan.news/haber/nvidia-donanim-satisindan-model-gelistiriciligine-ve-cip-kiralamaya-geciyor"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137053264319569991",
+   "handle": "mahfiegilmez",
+   "name": "Mahfi Eğilmez",
+   "text": "Sovyetler Birliği 1957'de Sputnik 1' i uzaya gönderdiğinde Ruslardan çok daha ileride olduğunu sanan Amerikalılar dehşete kapıldı. Hemen Vanguard TV3'ü uzaya fırlattılar ama kalkıştan hemen sonra patladı. Basın bu başarısız denemeye \"Kaputnik\" adını taktı.\nhttps://www.mahfiegilmez.com/2026/12/uzay-yars-nereye-evrildi.html",
+   "url": "https://x.com/mahfiegilmez/status/2137053264319569991",
+   "created_at": "2026-12-27T08:09:37+03:00",
+   "likes": 888,
+   "retweets": 61,
+   "replies": 35,
+   "views": 70151,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.mahfiegilmez.com/2026/12/uzay-yars-nereye-evrildi.html"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137091066960425079",
+   "handle": "mahfiegilmez",
+   "name": "Mahfi Eğilmez",
+   "text": "Soğuk savaş, sosyalizmin önderi Sovyetler Birliği ile kapitalizmin önderi ABD arasında olimpiyatlardan, sanata, oradan bilim ve tekniğe kadar büyük bir yarış yaratmıştı. Bu yarışın en önemli alanlarından biri uzay yarışıydı. \nhttps://www.mahfiegilmez.com/2026/12/uzay-yars-nereye-evrildi.html",
+   "url": "https://x.com/mahfiegilmez/status/2137091066960425079",
+   "created_at": "2026-12-27T10:39:50+03:00",
+   "likes": 205,
+   "retweets": 12,
+   "replies": 1,
+   "views": 43285,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.mahfiegilmez.com/2026/12/uzay-yars-nereye-evrildi.html"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137119501992783965",
+   "handle": "mahfiegilmez",
+   "name": "Mahfi Eğilmez",
+   "text": "Rezervler ve CDS Primi:",
+   "url": "https://x.com/mahfiegilmez/status/2137119501992783965",
+   "created_at": "2026-12-27T12:32:49+03:00",
+   "likes": 263,
+   "retweets": 34,
+   "replies": 20,
+   "views": 50781,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137120925388873933",
+   "handle": "mahfiegilmez",
+   "name": "Mahfi Eğilmez",
+   "text": "Dünyada ve Türkiye'de enflasyon:",
+   "url": "https://x.com/mahfiegilmez/status/2137120925388873933",
+   "created_at": "2026-12-27T12:38:29+03:00",
+   "likes": 804,
+   "retweets": 157,
+   "replies": 60,
+   "views": 78546,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137124199638401134",
+   "handle": "mahfiegilmez",
+   "name": "Mahfi Eğilmez",
+   "text": "Net Asgari Ücretle ilgili Yılın Açlık Sınırı Karşılaştırması:",
+   "url": "https://x.com/mahfiegilmez/status/2137124199638401134",
+   "created_at": "2026-12-27T12:51:29+03:00",
+   "likes": 450,
+   "retweets": 97,
+   "replies": 29,
+   "views": 40656,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137126239009935568",
+   "handle": "mahfiegilmez",
+   "name": "Mahfi Eğilmez",
+   "text": "Melissa Vargas 2026'nın en iyi voleybolcusu 👏👏👏",
+   "url": "https://x.com/mahfiegilmez/status/2137126239009935568",
+   "created_at": "2026-12-27T12:59:35+03:00",
+   "likes": 1360,
+   "retweets": 62,
+   "replies": 23,
+   "views": 40043,
+   "is_quote": true,
+   "is_retweet": false,
+   "links": [],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137158850910224498",
+   "handle": "mahfiegilmez",
+   "name": "Mahfi Eğilmez",
+   "text": "Melissa Vargas 2026 yılının en iyi voleybolcusu seçildi. Dünyanın 1 numarası diyor https://x.com/volleyballworld. \nFenerbahçe S.K kulüp sayfalarında buna niçin yer vermez anlamak mümkün değil. https://www.fenerbahce.org/",
+   "url": "https://x.com/mahfiegilmez/status/2137158850910224498",
+   "created_at": "2026-12-27T15:09:11+03:00",
+   "likes": 2386,
+   "retweets": 192,
+   "replies": 78,
+   "views": 84719,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://x.com/volleyballworld",
+    "https://www.fenerbahce.org/"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137169133288735150",
+   "handle": "mahfiegilmez",
+   "name": "Mahfi Eğilmez",
+   "text": "Enflasyonda Gelişmekte Olan Ülkeler Ortalaması (GOÜ) ve Türkiye:",
+   "url": "https://x.com/mahfiegilmez/status/2137169133288735150",
+   "created_at": "2026-12-27T15:50:02+03:00",
+   "likes": 297,
+   "retweets": 53,
+   "replies": 16,
+   "views": 34222,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137169753718345982",
+   "handle": "mahfiegilmez",
+   "name": "Mahfi Eğilmez",
+   "text": "Vargas haberini Fenerbahçe SK web sitesine az önce koydular.",
+   "url": "https://x.com/mahfiegilmez/status/2137169753718345982",
+   "created_at": "2026-12-27T15:52:30+03:00",
+   "likes": 771,
+   "retweets": 27,
+   "replies": 24,
+   "views": 35785,
+   "is_quote": true,
+   "is_retweet": false,
+   "links": [],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137235483935580442",
+   "handle": "mahfiegilmez",
+   "name": "Mahfi Eğilmez",
+   "text": "Fenerbahçe Galatasaray kadınlar Türkiye kupası basket final maçı olaylar ve sahaya atılan maddeler nedeniyle durdu, salon boşaltıldı. Salona o meşaleler nasıl sokuldu anlamaya imkan yok. Devlet, espri yapanların, eleştiri yapanların peşinde koşacağına şu rezillikleri önlemeye çalışsa ya.",
+   "url": "https://x.com/mahfiegilmez/status/2137235483935580442",
+   "created_at": "2026-12-27T20:13:41+03:00",
+   "likes": 1713,
+   "retweets": 120,
+   "replies": 74,
+   "views": 62111,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2136917553012265460",
+   "handle": "medreyata",
+   "name": "Erdem Atay",
+   "text": "Dediğimiz olmuş…",
+   "url": "https://x.com/medreyata/status/2136917553012265460",
+   "created_at": "2026-12-26T23:10:21+03:00",
+   "likes": 3237,
+   "retweets": 698,
+   "replies": 60,
+   "views": 107858,
+   "is_quote": true,
+   "is_retweet": false,
+   "links": [],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137241369450365317",
+   "handle": "medreyata",
+   "name": "Erdem Atay",
+   "text": "Demek ki neymiş, ‘ben gazeteciyim aldığım duyumu paylaştım’ deyip işin içinden çıkmamışım, yırtmamışım da…",
+   "url": "https://x.com/medreyata/status/2137241369450365317",
+   "created_at": "2026-12-27T20:37:05+03:00",
+   "likes": 454,
+   "retweets": 44,
+   "replies": 11,
+   "views": 15294,
+   "is_quote": true,
+   "is_retweet": false,
+   "links": [],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137135156381331923",
+   "handle": "mesutcevik",
+   "name": "Mesut Çevik",
+   "text": "Tesla şimdi tam akıllı cihaz oldu 😂 @KantanNewsX @ismkdc",
+   "url": "https://x.com/mesutcevik/status/2137135156381331923",
+   "created_at": "2026-12-27T13:35:01+03:00",
+   "likes": 74,
+   "retweets": 3,
+   "replies": 7,
+   "views": 25779,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "video"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137239630030442556",
+   "handle": "mesutcevik",
+   "name": "Mesut Çevik",
+   "text": "Gülerken güldüren adama geldik. Hayırlısı ile düşmez ise güleceğiz 😀 @ozgurturhan38",
+   "url": "https://x.com/mesutcevik/status/2137239630030442556",
+   "created_at": "2026-12-27T20:30:10+03:00",
+   "likes": 9,
+   "retweets": 0,
+   "replies": 0,
+   "views": 2919,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137144941532835956",
+   "handle": "TamgaTurk",
+   "name": "TamgaTürk",
+   "text": "Kayyım Kılıçdaroğlu: 'CHP'nin Oyları Yüzde 10-11' \n\n💢Kararsızların önemli bir kısmının eski AKP seçmeni olduğunu belirten Kılıçdaroğlu, bu kesimi kazanabileceklerini iddia etti.\n\nhttps://www.tamgaturk.com/kayyim-kilicdaroglu-chpnin-oylari-yuzde-10-11/85817",
+   "url": "https://x.com/TamgaTurk/status/2137144941532835956",
+   "created_at": "2026-12-27T14:13:54+03:00",
+   "likes": 20,
+   "retweets": 0,
+   "replies": 1,
+   "views": 1262,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.tamgaturk.com/kayyim-kilicdaroglu-chpnin-oylari-yuzde-10-11/85817"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137232238655791542",
+   "handle": "TamgaTurk",
+   "name": "TamgaTürk",
+   "text": "Salih Şenöz Yazdı | Vahdettin Üzerinden Bir İhanet Meselesi \n\n📍\"Ülke siyasetçilerinden beklenen şey tarih üzerinden algı yapmaları, ideolojik çatışmalar yaratmaları değil Türk milletinin her konuda huzurunu ve refahını sağlamaları, insanca yaşaması için mücadele etmeleri, mecliste bu yönde kanunlar çıkarmalarıdır. Peki Vahdettin vatan haini miydi? Gelin biraz bunu inceleyelim.\"\n\nhttps://www.tamgaturk.com/yazarlar/salih-senoz/vahdettin-uzerinden-bir-ihanet-meselesi/85818",
+   "url": "https://x.com/TamgaTurk/status/2137232238655791542",
+   "created_at": "2026-12-27T20:00:48+03:00",
+   "likes": 24,
+   "retweets": 3,
+   "replies": 1,
+   "views": 1198,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.tamgaturk.com/yazarlar/salih-senoz/vahdettin-uzerinden-bir-ihanet-meselesi/85818"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137147804091080785",
+   "handle": "timursoykan111",
+   "name": "Timur Soykan",
+   "text": "BirGün TV’de yayında. Prof. Yankı Yazgan anlattı: Erdoğan’a bağlılığın psikolojisi… I Timur So... https://youtu.be/exb4IxeINbU?is=8cpdL9y4ffRPy6t9 @YouTube aracılığıyla",
+   "url": "https://x.com/timursoykan111/status/2137147804091080785",
+   "created_at": "2026-12-27T14:25:17+03:00",
+   "likes": 247,
+   "retweets": 28,
+   "replies": 7,
+   "views": 20795,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://youtu.be/exb4IxeINbU?is=8cpdL9y4ffRPy6t9"
+   ],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137092072658055389",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Emekli Tuğgeneral Mustafa Köse yazdı...\n\nHaydi kızlar askere! \n\nhttps://www.veryansintv.com/kose-yazisi/mustafa-kose/haydi-kizlar-askere",
+   "url": "https://x.com/veryansintvcom/status/2137092072658055389",
+   "created_at": "2026-12-27T10:43:50+03:00",
+   "likes": 14,
+   "retweets": 3,
+   "replies": 0,
+   "views": 2169,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/kose-yazisi/mustafa-kose/haydi-kizlar-askere"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137105747041558703",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Yıldırım Koç asgari ücretin neden düşük tutulduğunu açıkladı: İşçiler ne yapabilir? \n\nhttps://www.veryansintv.com/yildirim-koc-asgari-ucretin-neden-dusuk-tutuldugunu-acikladi-isciler-ne-yapabilir",
+   "url": "https://x.com/veryansintvcom/status/2137105747041558703",
+   "created_at": "2026-12-27T11:38:10+03:00",
+   "likes": 5,
+   "retweets": 2,
+   "replies": 0,
+   "views": 1228,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/yildirim-koc-asgari-ucretin-neden-dusuk-tutuldugunu-acikladi-isciler-ne-yapabilir"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137107602039333178",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Mansur Yavaş ve bağımsız başkanlardan Özgür Özel’e ziyaret: Yeni Parti’de beklenti arttı \n\nhttps://www.veryansintv.com/mansur-yavas-ve-bagimsiz-baskanlardan-ozgur-ozele-ziyaret-yeni-partide-beklenti-artti",
+   "url": "https://x.com/veryansintvcom/status/2137107602039333178",
+   "created_at": "2026-12-27T11:45:32+03:00",
+   "likes": 7,
+   "retweets": 0,
+   "replies": 1,
+   "views": 1637,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/mansur-yavas-ve-bagimsiz-baskanlardan-ozgur-ozele-ziyaret-yeni-partide-beklenti-artti"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137107718418887057",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Kemer’deki işgal ve yağmaya suç duyurusu! \n\nhttps://www.veryansintv.com/kemerdeki-isgal-ve-yagmaya-suc-duyurusu",
+   "url": "https://x.com/veryansintvcom/status/2137107718418887057",
+   "created_at": "2026-12-27T11:46:00+03:00",
+   "likes": 14,
+   "retweets": 5,
+   "replies": 0,
+   "views": 1123,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/kemerdeki-isgal-ve-yagmaya-suc-duyurusu"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137107852540149800",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "‘F-35’ dayatmasında ‘S-400’ çıkmazı: Endonezya’dan açıklama geldi \n\nhttps://www.veryansintv.com/f-35-dayatmasinda-s-400-cikmazi-endonezyadan-aciklama-geldi",
+   "url": "https://x.com/veryansintvcom/status/2137107852540149800",
+   "created_at": "2026-12-27T11:46:32+03:00",
+   "likes": 37,
+   "retweets": 6,
+   "replies": 2,
+   "views": 2205,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/f-35-dayatmasinda-s-400-cikmazi-endonezyadan-aciklama-geldi"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137108016101269903",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Fon soruşturması: Eski AKP milletvekili Ertan Aydın, Tera Portföy Genel Müdürü Alper Öztürk ve Yunus Arıncı tahliye edildi \n\nhttps://www.veryansintv.com/fon-sorusturmasi-eski-akp-milletvekili-ertan-aydin-tera-portfoy-genel-muduru-alper-ozturk-ve-yunus-arinci-tahliye-edildi",
+   "url": "https://x.com/veryansintvcom/status/2137108016101269903",
+   "created_at": "2026-12-27T11:47:11+03:00",
+   "likes": 67,
+   "retweets": 20,
+   "replies": 3,
+   "views": 2731,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/fon-sorusturmasi-eski-akp-milletvekili-ertan-aydin-tera-portfoy-genel-muduru-alper-ozturk-ve-yunus-arinci-tahliye-edildi"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137108294107836756",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Orkun Özeller yazdı: Tarım artık bir güvenlik sorunudur \n\nhttps://www.veryansintv.com/kose-yazisi/orkun-ozeller/tarim-artik-bir-guvenlik-sorunudur",
+   "url": "https://x.com/veryansintvcom/status/2137108294107836756",
+   "created_at": "2026-12-27T11:48:17+03:00",
+   "likes": 27,
+   "retweets": 5,
+   "replies": 0,
+   "views": 1612,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/kose-yazisi/orkun-ozeller/tarim-artik-bir-guvenlik-sorunudur"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137108572542783563",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Prof. Dr. Şahin Filiz yazdı…\n\nStatükonun talihi: İhsan Eliaçık ve kurulamayan muhalefet \n\nhttps://www.veryansintv.com/kose-yazisi/sahin-filiz/statukonun-talihi-ihsan-eliacik-ve-kurulamayan-muhalefet",
+   "url": "https://x.com/veryansintvcom/status/2137108572542783563",
+   "created_at": "2026-12-27T11:49:23+03:00",
+   "likes": 7,
+   "retweets": 3,
+   "replies": 0,
+   "views": 990,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/kose-yazisi/sahin-filiz/statukonun-talihi-ihsan-eliacik-ve-kurulamayan-muhalefet"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137108739685519418",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Emekli Tuğgeneral Mustafa Köse yazdı: Haydi kızlar askere! \n\nhttps://www.veryansintv.com/kose-yazisi/mustafa-kose/haydi-kizlar-askere",
+   "url": "https://x.com/veryansintvcom/status/2137108739685519418",
+   "created_at": "2026-12-27T11:50:03+03:00",
+   "likes": 24,
+   "retweets": 9,
+   "replies": 1,
+   "views": 3933,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/kose-yazisi/mustafa-kose/haydi-kizlar-askere"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137110549821350349",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Asıl Mesele yayında!\n\nBelediyede kamera tuzağı! Kadın personel aylarca takip edildi…‘FETÖ’nün öğrettiği yöntemler yaşıyor’\n\nMerve Duman – Yusuf Yavuz – Av. Hıdır Kırkıcı\n\nİzlemek için:\n\nhttps://www.youtube.com/watch?v=opOUPNCXqKE",
+   "url": "https://x.com/veryansintvcom/status/2137110549821350349",
+   "created_at": "2026-12-27T11:57:15+03:00",
+   "likes": 24,
+   "retweets": 5,
+   "replies": 1,
+   "views": 1972,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.youtube.com/watch?v=opOUPNCXqKE"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 2,
+   "continues": null
+  },
+  {
+   "id": "2137113091963834527",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "'Yoksul aile' ziyareti tepki çeken AKP'li başkan Serkan Civa'dan açıklama:\n\n“Öncelikle yaşanan yanlış anlaşılmadan dolayı ilgili aileden ve kamuoyundan içtenlikle özür diliyorum. Bizler asla bir ailenin rızası ve izni olmadan evine girmeyiz, çekim yapmayız. Bu konudaki hassasiyetimiz nettir.\n\nÜslup konusuna gelince; burası küçük bir ilçe, birbirimizi tanıyoruz. Konuşma tarzımız ve samimiyetimiz bundan kaynaklanıyor. Amacımız asla kimseyi rencide etmek, küçümsemek veya incitmek değildir.\n\nPaylaşımlarımızı ailelerin rızası ve izni olmadan kesinlikle yapmayız. Paylaşımlarımızı da yalnızca hayrı yaymak, iyiliklerin çoğalmasına vesile olmak ve daha fazla ihtiyaç sahibine ulaşabilmek amacıyla yapıyoruz. Bunun dışında hiçbir amacımız yok.\n\nYaşanan yanlış anlaşılmadan dolayı herkesten içtenlikle özür diliyorum. Yapılan uyarıları dikkate alıyorum.”\n\nhttps://www.veryansintv.com/akpli-baskan-serkan-civanin-yoksul-aile-ziyareti-tepki-cekti-abla-senin-evin-de-kotu-ya",
+   "url": "https://x.com/veryansintvcom/status/2137113091963834527",
+   "created_at": "2026-12-27T12:07:21+03:00",
+   "likes": 43,
+   "retweets": 8,
+   "replies": 7,
+   "views": 3179,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/akpli-baskan-serkan-civanin-yoksul-aile-ziyareti-tepki-cekti-abla-senin-evin-de-kotu-ya"
+   ],
+   "media": [
+    "video"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137125673961488722",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Van’ın Muradiye ilçesindeki depremlerde bilanço açıklandı \n\nÇevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, Van'ın Muradiye ilçesinde meydana gelen depremlerin ardından hasar tespit çalışmalarının tamamlandığını bildirdi. İnceleme sonucu, 48 bağımsız bölümün yıkıldığı, 449'u kerpiç, toplam 592 konutun ağır hasarlı olduğu tespit edildi.\n\nhttps://www.veryansintv.com/vanin-muradiye-ilcesindeki-depremlerde-bilanco-aciklandi",
+   "url": "https://x.com/veryansintvcom/status/2137125673961488722",
+   "created_at": "2026-12-27T12:57:21+03:00",
+   "likes": 8,
+   "retweets": 0,
+   "replies": 0,
+   "views": 1005,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/vanin-muradiye-ilcesindeki-depremlerde-bilanco-aciklandi"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137138749007884435",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "ABD savaş gemisi Küba kıyılarından görüntülendi! Diaz-Canel’den açıklama… \n\nAmerikan donanmasına ait Hershel \"Woody\" Williams adlı savaş gemisi, Küba kıyılarında bir yolcu gemisinden görüntülendi. Küba Devlet Başkanı Miguel Diaz-Canel, olası ABD müdahalesine karşı hazırlıklı olduklarını söyledi. Dominik Cumhuriyeti ise Küba'ya giden bir gemideki yaklaşık 265 bin litre dizel yakıta el koydu.\n\nhttps://www.veryansintv.com/abd-savas-gemisi-kuba-kiyilarindan-goruntulendi-diaz-canelden-aciklama",
+   "url": "https://x.com/veryansintvcom/status/2137138749007884435",
+   "created_at": "2026-12-27T13:49:18+03:00",
+   "likes": 20,
+   "retweets": 5,
+   "replies": 1,
+   "views": 1618,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/abd-savas-gemisi-kuba-kiyilarindan-goruntulendi-diaz-canelden-aciklama"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137156900135313424",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Van’da 4 ilçe afet bölgesi ilan edildi!\n\nİçişleri Bakanı Mustafa Çiftçi, depremlerin merkez üssü Muradiye ilçesinin tüm mahalleleri ile Çaldıran, Erciş ve Tuşba ilçelerinin afetten etkilenen mahallelerinin “Genel Hayata Etkili Afet Bölgesi” kabul edildiğini bildirdi.\n\nhttps://www.veryansintv.com/vanin-muradiye-ilcesindeki-depremlerde-bilanco-aciklandi",
+   "url": "https://x.com/veryansintvcom/status/2137156900135313424",
+   "created_at": "2026-12-27T15:01:26+03:00",
+   "likes": 8,
+   "retweets": 0,
+   "replies": 0,
+   "views": 1180,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/vanin-muradiye-ilcesindeki-depremlerde-bilanco-aciklandi"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137160009087635512",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "İsmet Hergünşen yazdı…\n\n2027 Türkiye rotası \n\nhttps://www.veryansintv.com/kose-yazisi/ismet-hergunsen/2027-turkiye-rotasi",
+   "url": "https://x.com/veryansintvcom/status/2137160009087635512",
+   "created_at": "2026-12-27T15:13:47+03:00",
+   "likes": 2,
+   "retweets": 1,
+   "replies": 0,
+   "views": 1062,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/kose-yazisi/ismet-hergunsen/2027-turkiye-rotasi"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137172911442280832",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Dervişoğlu: İyi Parti seçim startını verdi \n\nhttps://www.veryansintv.com/dervisoglu-iyi-parti-secim-startini-verdi",
+   "url": "https://x.com/veryansintvcom/status/2137172911442280832",
+   "created_at": "2026-12-27T16:05:03+03:00",
+   "likes": 21,
+   "retweets": 2,
+   "replies": 0,
+   "views": 1610,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/dervisoglu-iyi-parti-secim-startini-verdi"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137186248200736984",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Staj ve çıraklık sigortası mağdurları: Emeğimiz yok sayılamaz \n\nhttps://www.veryansintv.com/staj-ve-ciraklik-sigortasi-magdurlari-emegimiz-yok-sayilamaz",
+   "url": "https://x.com/veryansintvcom/status/2137186248200736984",
+   "created_at": "2026-12-27T16:58:03+03:00",
+   "likes": 207,
+   "retweets": 186,
+   "replies": 27,
+   "views": 2976,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/staj-ve-ciraklik-sigortasi-magdurlari-emegimiz-yok-sayilamaz"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137218318687682965",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Yangından kurtulan tek ormanda mermer ocağı izni! \n\nAntalya Gündoğmuş’ta 2021’de çıkan orman yangınından kaçan yaban hayvanlarının sığınağı olan ormanda mermer ocağı izni verildi…\n\nYusuf Yavuz'un haberi...\n\nhttps://www.veryansintv.com/yangindan-kurtulan-tek-ormanda-mermer-ocagi-izni",
+   "url": "https://x.com/veryansintvcom/status/2137218318687682965",
+   "created_at": "2026-12-27T19:05:29+03:00",
+   "likes": 27,
+   "retweets": 15,
+   "replies": 0,
+   "views": 2095,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/yangindan-kurtulan-tek-ormanda-mermer-ocagi-izni"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137226619353976915",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Selim Erdoğan’dan Nagehan Alçı’ya dikkat çeken ‘takvim’ hatırlatması \n\nhttps://www.veryansintv.com/selim-erdogandan-nagehan-alciya-dikkat-ceken-takvim-hatirlatmasi",
+   "url": "https://x.com/veryansintvcom/status/2137226619353976915",
+   "created_at": "2026-12-27T19:38:28+03:00",
+   "likes": 17,
+   "retweets": 3,
+   "replies": 0,
+   "views": 1220,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/selim-erdogandan-nagehan-alciya-dikkat-ceken-takvim-hatirlatmasi"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137230913721208914",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Asıl Mesele yayında | Merve Duman – Yusuf Yavuz – Av. Hıdır Kırkıcı\n\nBelediyede kamera tuzağı! Kadın personel aylarca takip edildi…‘FETÖ’nün öğrettiği yöntemler yaşıyor'\n\nİzlemek için:\nhttps://www.youtube.com/watch?v=opOUPNCXqKE",
+   "url": "https://x.com/veryansintvcom/status/2137230913721208914",
+   "created_at": "2026-12-27T19:55:32+03:00",
+   "likes": 14,
+   "retweets": 4,
+   "replies": 1,
+   "views": 1036,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.youtube.com/watch?v=opOUPNCXqKE"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137231093690478920",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Emekli Tuğgeneral Mustafa Köse yazdı: Haydi kızlar askere! \n\nhttps://www.veryansintv.com/kose-yazisi/mustafa-kose/haydi-kizlar-askere",
+   "url": "https://x.com/veryansintvcom/status/2137231093690478920",
+   "created_at": "2026-12-27T19:56:15+03:00",
+   "likes": 11,
+   "retweets": 3,
+   "replies": 0,
+   "views": 1715,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/kose-yazisi/mustafa-kose/haydi-kizlar-askere"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137231523971751947",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Yıldırım Koç asgari ücretin neden düşük tutulduğunu açıkladı: İşçiler ne yapabilir? \n\nhttps://www.veryansintv.com/yildirim-koc-asgari-ucretin-neden-dusuk-tutuldugunu-acikladi-isciler-ne-yapabilir",
+   "url": "https://x.com/veryansintvcom/status/2137231523971751947",
+   "created_at": "2026-12-27T19:57:57+03:00",
+   "likes": 9,
+   "retweets": 1,
+   "replies": 0,
+   "views": 962,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/yildirim-koc-asgari-ucretin-neden-dusuk-tutuldugunu-acikladi-isciler-ne-yapabilir"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137231643140149279",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "İsmet Hergünşen yazdı: 2027 Türkiye rotası \n\nhttps://www.veryansintv.com/kose-yazisi/ismet-hergunsen/2027-turkiye-rotasi",
+   "url": "https://x.com/veryansintvcom/status/2137231643140149279",
+   "created_at": "2026-12-27T19:58:26+03:00",
+   "likes": 3,
+   "retweets": 3,
+   "replies": 0,
+   "views": 911,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/kose-yazisi/ismet-hergunsen/2027-turkiye-rotasi"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137232720820609197",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Rakamlarla Türkiye Ekonomisi yayında...\n\nAsgari Ücret Neden Düşük? Dünya ile Aramızdaki Fark! Bütçe ve Made in EU\n\nYıldırım Koç - Burakhan Başaran\n\nİzlemek için:\n\nhttps://www.youtube.com/watch?v=0Oknhnw9TYE&t=1173s",
+   "url": "https://x.com/veryansintvcom/status/2137232720820609197",
+   "created_at": "2026-12-27T20:02:43+03:00",
+   "likes": 5,
+   "retweets": 2,
+   "replies": 1,
+   "views": 1485,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.youtube.com/watch?v=0Oknhnw9TYE&t=1173s"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 2,
+   "continues": null
+  },
+  {
+   "id": "2137234813719335255",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "ABD savaş gemisi Küba kıyılarından görüntülendi! Diaz-Canel’den açıklama… \n\nhttps://www.veryansintv.com/abd-savas-gemisi-kuba-kiyilarindan-goruntulendi-diaz-canelden-aciklama",
+   "url": "https://x.com/veryansintvcom/status/2137234813719335255",
+   "created_at": "2026-12-27T20:11:02+03:00",
+   "likes": 9,
+   "retweets": 2,
+   "replies": 0,
+   "views": 982,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/abd-savas-gemisi-kuba-kiyilarindan-goruntulendi-diaz-canelden-aciklama"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137234896414273755",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Yangından kurtulan tek ormanda mermer ocağı izni! \n\nhttps://www.veryansintv.com/yangindan-kurtulan-tek-ormanda-mermer-ocagi-izni",
+   "url": "https://x.com/veryansintvcom/status/2137234896414273755",
+   "created_at": "2026-12-27T20:11:21+03:00",
+   "likes": 12,
+   "retweets": 5,
+   "replies": 0,
+   "views": 991,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/yangindan-kurtulan-tek-ormanda-mermer-ocagi-izni"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137235056309489928",
+   "handle": "veryansintvcom",
+   "name": "Veryansıntv.com",
+   "text": "Van’ın Muradiye ilçesindeki depremlerde bilanço açıklandı: 4 ilçe hakkında ‘afet bölgesi’ kararı! \n\nhttps://www.veryansintv.com/vanin-muradiye-ilcesindeki-depremlerde-bilanco-aciklandi",
+   "url": "https://x.com/veryansintvcom/status/2137235056309489928",
+   "created_at": "2026-12-27T20:11:59+03:00",
+   "likes": 1,
+   "retweets": 0,
+   "replies": 0,
+   "views": 1065,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [
+    "https://www.veryansintv.com/vanin-muradiye-ilcesindeki-depremlerde-bilanco-aciklandi"
+   ],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137187635982479681",
+   "handle": "yunuspaksoy",
+   "name": "Yunus Paksoy",
+   "text": "TRUMP’IN MESAJI NEYDİ\nNEYE SEBEP OLDU\n\nTrump, salı gecesi (Türkiye saatiyle çarşamba sabaha karşı) İsrail’in yeni başbakanı Gadi Eisenkot’u ağırlarken söyledikleri Türkiye’yi de, İsrail’i de, Amerika’yı da karıştırdı. Yazı günüme 4 gün varken bunları söyleyince mesele hakkında sizinle burada konuşamadık.\n \nFakat madem üzerinden 4 gün geçti… Trump’ın hem ne dediğini hem ne demek istediğini hem de bu mesajların neye sebep olduğunu gelin masaya yatıralım.\n \n*\n \n1- NE DEDİ?\n \n-İsrail, Türkiye'ye o kadar yakın değil ama ben yakınım ve Cumhurbaşkanı Erdoğan'a büyük saygı duyuyorum. \n \n-O benim dostum ve NATO üyesi. \n \n-Cumhurbaşkanı Erdoğan ile çok istisnai bir ilişkim var. O çok güçlü bir adam. Türkiye çok güçlü bir ülke. \n \n-İnsanlar farkında değil ama bin yıl boyunca farklı isimlerle süren Suriye'yi deviren aslında Türkiye'ydi ve bunu yapan oydu.\n \n-Erdoğan, Orta Doğu'da devasa bir orduya, devasa bir askeri güce sahip çok güçlü bir adam. İnsanlar ne kadar büyük olduğunu fark etmiyor. \n \n-Ama o benim tarafımda ve dolayısıyla İsrail'in tarafında.\n \nSırf “tamamını yaz tamamını” diyenler üşüşmesin diye artık ezberlediğimiz açıklamayı tekrar etmek istedim.\n \n*\n \n2- NE DEMEK İSTEDİ?\n \nŞimdi… Trump’ın geldiği günden beri iki ülke arasında çıkabilecek tehlikeli bir durumu engellemek istediği malum. \n \nABD’nin Türkiye Büyükelçisi Barrack’ın bundan 14 ay önce “Türkiye ile İsrail savaşmayacak” diye ortaya koyduğu yönetim politikasını hatırlayın.\n \nBaşkan’ın İsrail’e verdiği uyarılara da bakabiliriz.\nNetanyahu’ya çok net kırmızı çizgiler çekti. “Makul ol” vakası, F-35 satışına engel olma baskılarına “kime ne uçak satacağıma ben karar veririm” cevabı ve Erdoğan ile ilişkisinin her daim güçlü olduğunu yüzüne söylemesi örnekleri.\n \nBurada Trump’ın söylediği, “Türkiye tarafından size bir sıkıntı çıkmaması için ben burada olacağım” tarzında bir güvence.\n \nBu cümlenin hemen öncesinde dediği de şu: “Erdoğan, Orta Doğu'da devasa bir orduya, devasa bir askeri güce sahip çok güçlü bir adam. İnsanlar ne kadar büyük olduğunu fark etmiyor.”\n \nTrump’ın cümlesi haddini aştı mı? Evet.\n \nTrump’ın hemen hemen her gün bir cümlesi o ya da bu yöne haddini aşıyor mu? Evet.\n \nTrump’ın söylediklerini sürekli yorumlamam ve Türk izleyicisine/okuyucusuna açıklamam gerekiyor mu? Evet.\n \nBu da tıpkı öyle bir açıklamaydı.\n \n*\n \n3- NEYE SEBEP OLDU?\n \nTrump ile Eisenkot görüşmesi bittikten sonra Eisenkot otele gitti. İsrailli gazetecilerle toplandı ve şöyle dedi…\n \n“Türkiye’yi düşmana dönüştürmenin çıkarımıza olduğunu düşünmüyorum.”\n \n“Netanyahu’nun düştüğü hataya düşme” uyarısı barizdi Trump’ın. Eisenkot da uyarıyı almış ve Netanyahu dönemindeki Türkiye söylemini 180 derece değiştirmiş oldu.\n \nBırakın Eisenkot’u Netanyahu bile kendi söylemini 180 derece değiştirdi.\n \n-Türkiye'yi düşman olarak gören biz değiliz; bizi düşman gören Türkiye'dir. \n \n-Erdoğan bana 6 saatte bir Hitler diyordu. \n \n-Türkiye ile temasları sürdürmüştüm. Bunun da basit nedeni, iki güç arasında bir çatışmadan mümkün olduğunca kaçınmamız gerektiğini düşünmemdi. \n \n-Bu iyi bir fikir değil. Bunun Orta Doğu için iyi bir fikir olduğunu düşünmüyorum. Ne Türkiye için ne de bizim için iyi bir fikir. \n \n*\n \nŞimdi de sonuç…\n \n“İsrail’in yanında” sözünü asıl manasına bakmadan olduğu gibi alanlara Netanyahu kısa bir yakın tarih hatırlatması yapmıştır.\n \nBen, iç siyasi polemiğe girmedim, girmeyi de düşünmüyorum.\n \nYıllardır burada naçizane ABD’nin iç ve dış politikasını aktarırım, bir de malum Trump geldiğinden beri neyi, ne zaman, nasıl söyleyeceğini ve yapacağını tahmin etmeye çalışırım.\n \nO son cümle, manşetler için “seksi” bir flaştı. Fakat o haliyle arkası da altı da bomboş bir iddiaydı...",
+   "url": "https://x.com/yunuspaksoy/status/2137187635982479681",
+   "created_at": "2026-12-27T17:03:34+03:00",
+   "likes": 709,
+   "retweets": 71,
+   "replies": 78,
+   "views": 88539,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [
+    "photo"
+   ],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137216114610606376",
+   "handle": "yunuspaksoy",
+   "name": "Yunus Paksoy",
+   "text": "Son 24 saatte ABD içinde Florida’ya nakledilen yakıt ikmal uçağı sayısının 22’ye çıktığı söyleniyor (AFP)\n\nKüba Devlet Başkanı Miguel Díaz-Canel \"gizli saldırı tehlikesine karşı hazırlanıyoruz. Teslim olmayacağız” dedi.",
+   "url": "https://x.com/yunuspaksoy/status/2137216114610606376",
+   "created_at": "2026-12-27T18:56:43+03:00",
+   "likes": 980,
+   "retweets": 68,
+   "replies": 37,
+   "views": 57607,
+   "is_quote": true,
+   "is_retweet": false,
+   "links": [],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  },
+  {
+   "id": "2137255368371622153",
+   "handle": "yunuspaksoy",
+   "name": "Yunus Paksoy",
+   "text": "TRUMP:\n\nİran, nükleer faaliyetlerinin \"eskiye göre daha güçlü\" olduğunu söylüyor. Bu neyin nesi oluyor şimdi?",
+   "url": "https://x.com/yunuspaksoy/status/2137255368371622153",
+   "created_at": "2026-12-27T21:32:42+03:00",
+   "likes": 839,
+   "retweets": 41,
+   "replies": 72,
+   "views": 66321,
+   "is_quote": false,
+   "is_retweet": false,
+   "links": [],
+   "media": [],
+   "thread_parts": 1,
+   "continues": null
+  }
+ ]
 }
